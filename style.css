@@ -399,4 +399,10 @@ footer p {
 .eh-project-card {
   min-height: 210px;
 }
-
+.foto-principal {
+  width: 100%;
+  max-width: 380px;
+  border-radius: 14px;
+  margin-top: 24px;
+  display: block;
+}
