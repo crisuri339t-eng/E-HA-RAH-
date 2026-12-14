@@ -4,62 +4,168 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0B1F3A">
-  <meta name="description" content="Relatos E-HA-RAH: cuentos, mitología, historias y expresiones culturales.">
+  <meta name="description" content="Relatos E-HA-RAH: cuentos, mitologías, historias y creatividad.">
   <title>Relatos | E-HA-RAH</title>
   <link rel="stylesheet" href="style.css">
+
   <style>
     .stories-hero {
-      padding: 90px 8%;
+      position: relative;
+      min-height: 540px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
       text-align: center;
-      background: radial-gradient(ellipse at center, #291C48, #071426 75%);
-    }
-    .stories-hero h1 {
-      color: #F4D987;
-      font-size: clamp(2.5rem, 6vw, 4rem);
-      margin-bottom: 20px;
-    }
-    .stories-hero p, .stories-intro {
-      color: #B9C1CE;
-      max-width: 780px;
-      margin: 0 auto;
-    }
-    .stories-content {
       padding: 65px 8%;
+      overflow: hidden;
+      background:
+        linear-gradient(180deg, rgba(7,20,38,.25), rgba(7,20,38,.88)),
+        url("relatos-eharah.png") center 55% / cover no-repeat;
+    }
+
+    .stories-hero .eyebrow {
+      color: #F4D987;
+      letter-spacing: 4px;
+      font-size: .8rem;
+    }
+
+    .stories-hero h1 {
+      color: #FFF0C2;
+      font-size: clamp(2.4rem, 6vw, 4.5rem);
+      margin: 18px 0;
+      text-shadow: 0 3px 20px #000;
+    }
+
+    .stories-hero p {
+      color: #fff;
+      max-width: 720px;
+      line-height: 1.8;
+      font-size: 1.08rem;
+      text-shadow: 0 2px 10px #000;
+    }
+
+    .stories-content {
+      padding: 75px 8%;
       text-align: center;
     }
+
+    .stories-intro {
+      color: #B9C1CE;
+      max-width: 760px;
+      margin: 15px auto;
+      line-height: 1.8;
+    }
+
     .story-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 24px;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 25px;
       max-width: 1100px;
       margin: 45px auto;
     }
+
     .story-card {
-      padding: 30px;
+      padding: 32px 27px;
       text-align: left;
-      border: 1px solid rgba(212,175,55,.4);
-      border-radius: 12px;
-      background: linear-gradient(145deg,#142F50,#0B1F3A);
+      border: 1px solid rgba(212,175,55,.38);
+      border-radius: 18px;
+      background: linear-gradient(145deg,#172F50,#0B1F3A);
+      box-shadow: 0 12px 30px rgba(0,0,0,.22);
+      transition: transform .25s ease, border-color .25s ease,
+                  box-shadow .25s ease;
     }
+
+    .story-card:hover {
+      transform: translateY(-7px);
+      border-color: #D4AF37;
+      box-shadow: 0 16px 35px rgba(212,175,55,.12);
+    }
+
+    .story-number {
+      color: #D4AF37;
+      letter-spacing: 4px;
+      font-size: .85rem;
+    }
+
     .story-card h2 {
       color: #F4D987;
-      font-size: 1.35rem;
-      margin: 15px 0;
+      font-size: 1.4rem;
+      margin: 17px 0 12px;
     }
-    .story-card p { color: #B9C1CE; }
-    .story-number { color: #D4AF37; letter-spacing: 3px; }
+
+    .story-card p {
+      color: #C4CBD6;
+      line-height: 1.7;
+    }
+
     .editorial-note {
       max-width: 850px;
-      margin: 30px auto;
-      padding: 25px;
+      margin: 45px auto;
+      padding: 28px;
       border-left: 3px solid #D4AF37;
-      background: rgba(255,255,255,.035);
-      color: #B9C1CE;
+      border-radius: 0 14px 14px 0;
+      background: rgba(255,255,255,.045);
+      color: #C4CBD6;
       text-align: left;
+      line-height: 1.8;
     }
-    .back-home { margin: 35px 0; }
+
+    .editorial-note strong {
+      color: #F4D987;
+    }
+
+    .story-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+      margin: 30px auto;
+    }
+
+    .story-button {
+      display: inline-block;
+      padding: 14px 25px;
+      border: 1px solid #D4AF37;
+      border-radius: 30px;
+      color: #F8E8B0;
+      background: linear-gradient(135deg,#253C60,#111F39);
+      text-decoration: none;
+      font-weight: 600;
+      transition: all .25s ease;
+    }
+
+    .story-button:hover,
+    .story-button:focus-visible {
+      color: #071426;
+      background: linear-gradient(135deg,#F4D987,#D4AF37);
+      box-shadow: 0 5px 22px rgba(212,175,55,.25);
+      transform: translateY(-2px);
+    }
+
+    .story-invitation {
+      color: #D8DCE5;
+      line-height: 1.8;
+      margin-top: 35px;
+    }
+
+    @media(max-width:600px) {
+      .stories-hero {
+        min-height: 440px;
+        padding: 55px 7%;
+      }
+
+      .stories-content {
+        padding: 55px 6%;
+      }
+
+      .story-card {
+        padding: 26px 23px;
+      }
+    }
   </style>
 </head>
+
 <body>
 
 <header class="header">
@@ -75,24 +181,30 @@
 </header>
 
 <main>
+
   <section class="stories-hero">
     <p class="eyebrow">E-HA-RAH · CULTURA Y CREATIVIDAD</p>
     <h1>Relatos que nos conectan</h1>
     <p>
-      Cuentos, historias, mitologías y expresiones de la imaginación
-      humana. Un espacio abierto para compartir, descubrir y aprender.
+      Cada historia abre una puerta. Cada cultura guarda una memoria.
+      Te damos la bienvenida a un espacio para imaginar, descubrir,
+      compartir y aprender.
     </p>
   </section>
 
   <section class="stories-content">
+
     <p class="eyebrow">UN UNIVERSO DE HISTORIAS</p>
     <h2>Muchas voces, infinitas perspectivas.</h2>
+
     <p class="stories-intro">
-      Cada relato es una ventana a la imaginación, la memoria,
-      la cultura y las preguntas que acompañan a la humanidad.
+      La imaginación no tiene fronteras. Aquí tienen lugar los cuentos,
+      las tradiciones, las leyendas y las historias que nos invitan
+      a mirar el mundo desde diferentes perspectivas.
     </p>
 
     <div class="story-grid">
+
       <article class="story-card">
         <span class="story-number">01</span>
         <h2>Cuentos</h2>
@@ -125,9 +237,10 @@
         <h2>Voces colaboradoras</h2>
         <p>
           Un espacio para autores y creadores que deseen compartir
-          sus obras respetando siempre su autoría.
+          sus obras, respetando siempre su autoría.
         </p>
       </article>
+
     </div>
 
     <div class="editorial-note">
@@ -141,19 +254,29 @@
       </p>
     </div>
 
-    <p>
+    <p class="story-invitation">
       <strong>¿Quieres compartir una historia?</strong><br>
-      Escríbenos para conversar sobre colaboraciones y publicaciones.
+      Nos encantará conocer tu propuesta y conversar sobre
+      posibles colaboraciones.
     </p>
 
-    <a class="button" href="mailto:e.ha.rah.newearth@gmail.com?subject=Colaboracion%20E-HA-RAH">
-      Proponer una colaboración
-    </a>
+    <div class="story-actions">
+      <a class="story-button"
+         href="mailto:e.ha.rah.newearth@gmail.com?subject=Colaboracion%20E-HA-RAH">
+        Compartir una historia
+      </a>
 
-    <div class="back-home">
-      <a class="button" href="index.html">Volver al inicio</a>
+      <a class="story-button" href="biblioteca.html">
+        Explorar la biblioteca
+      </a>
+
+      <a class="story-button" href="index.html">
+        Volver al inicio
+      </a>
     </div>
+
   </section>
+
 </main>
 
 <footer>
