@@ -1,0 +1,352 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071427">
+<meta name="description" content="RICA — Red Independiente de Comunicación y Auxilio. Comunicación resiliente con y sin internet.">
+<title>RICA | E-HA-RAH</title>
+<style>
+:root {
+  --navy:#071427;
+  --blue:#0B1F3A;
+  --panel:#102849;
+  --gold:#D4AF37;
+  --light:#e9eef7;
+  --muted:#aab8cc;
+  --line:rgba(212,175,55,.3);
+}
+* {box-sizing:border-box}
+body {
+  margin:0;
+  font-family:system-ui,-apple-system,Segoe UI,sans-serif;
+  background:linear-gradient(160deg,var(--navy),#0b1930 65%,#111c35);
+  color:var(--light);
+  line-height:1.65;
+}
+header {
+  padding:34px 20px 25px;
+  text-align:center;
+  border-bottom:1px solid var(--line);
+  background:rgba(7,20,39,.8);
+}
+.brand {
+  color:var(--gold);
+  letter-spacing:5px;
+  font-size:13px;
+  font-weight:700;
+}
+h1 {
+  font-size:clamp(35px,8vw,58px);
+  margin:12px 0 0;
+  letter-spacing:3px;
+}
+.subtitle {color:var(--gold);font-size:17px}
+header p {max-width:760px;margin:12px auto;color:var(--muted)}
+nav {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:9px;
+  padding:14px;
+  background:#09182d;
+  position:sticky;
+  top:0;
+  z-index:5;
+  border-bottom:1px solid var(--line);
+}
+button,.navlink {
+  border:1px solid var(--line);
+  border-radius:9px;
+  padding:9px 14px;
+  background:#102849;
+  color:var(--light);
+  font-size:14px;
+  cursor:pointer;
+  text-decoration:none;
+}
+button:hover,.navlink:hover {
+  background:#203c61;
+}
+button.active {background:var(--gold);color:#071427}
+main {max-width:1050px;margin:auto;padding:24px 17px 65px}
+section {
+  margin:22px 0;
+  padding:23px;
+  border:1px solid var(--line);
+  background:rgba(16,40,73,.72);
+  border-radius:15px;
+}
+h2 {color:var(--gold);margin-top:0;font-size:23px}
+h3 {color:#f0d98b;margin-bottom:6px}
+p,li {color:#d5deeb}
+.small {color:var(--muted);font-size:13px}
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:13px;
+}
+.card {
+  background:rgba(7,20,39,.65);
+  border:1px solid rgba(212,175,55,.22);
+  padding:16px;
+  border-radius:12px;
+}
+.tag {
+  display:inline-block;
+  border:1px solid var(--line);
+  border-radius:30px;
+  padding:3px 9px;
+  font-size:12px;
+  color:var(--gold);
+  margin:3px;
+}
+.notice {
+  border-left:3px solid var(--gold);
+  padding:12px 15px;
+  background:rgba(212,175,55,.08);
+  border-radius:5px;
+}
+table {width:100%;border-collapse:collapse;font-size:14px}
+td,th {padding:11px;text-align:left;border-bottom:1px solid var(--line)}
+th {color:var(--gold)}
+a {color:#f0d98b}
+footer {
+  text-align:center;
+  padding:25px;
+  border-top:1px solid var(--line);
+  color:var(--muted);
+}
+.lang-en {display:none}
+body.english .lang-es {display:none}
+body.english .lang-en {display:block}
+body.english span.lang-en {display:inline}
+body.english span.lang-es {display:none}
+.status {
+  color:#f0d98b;
+  font-weight:700;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">E-HA-RAH · TECNOLOGÍA PARA LA VIDA</div>
+  <h1>RICA</h1>
+  <div class="subtitle">Red Independiente de Comunicación y Auxilio</div>
+  <p class="lang-es">Comunicación resiliente, privacidad y cooperación cuando las redes convencionales fallan.</p>
+  <p class="lang-en">Resilient communication, privacy and cooperation when conventional networks fail.</p>
+  <div><span class="tag">ANDROID</span><span class="tag">iPHONE</span><span class="tag">PC</span><span class="tag">OFFLINE FIRST</span></div>
+</header>
+
+<nav>
+  <a class="navlink" href="#inicio"><span class="lang-es">Inicio</span><span class="lang-en">Home</span></a>
+  <a class="navlink" href="#objetivo"><span class="lang-es">Objetivo</span><span class="lang-en">Purpose</span></a>
+  <a class="navlink" href="#tecnologia"><span class="lang-es">Tecnología</span><span class="lang-en">Technology</span></a>
+  <a class="navlink" href="#protocolos"><span class="lang-es">Protocolos</span><span class="lang-en">Protocols</span></a>
+  <a class="navlink" href="#seguridad"><span class="lang-es">Seguridad</span><span class="lang-en">Security</span></a>
+  <a class="navlink" href="#pruebas"><span class="lang-es">Pruebas</span><span class="lang-en">Testing</span></a>
+  <button id="languageButton" onclick="toggleLanguage()">EN / ES</button>
+</nav>
+
+<main>
+<section id="inicio">
+  <h2>01 · <span class="lang-es">Una red para permanecer comunicados</span><span class="lang-en">A network to stay connected</span></h2>
+  <p class="lang-es">RICA es una iniciativa de investigación y desarrollo de E-HA-RAH para estudiar, integrar y probar alternativas de comunicación durante emergencias, desastres naturales, apagones o interrupciones de internet y telefonía.</p>
+  <p class="lang-en">RICA is an E-HA-RAH research and development initiative to study, integrate and test communication alternatives during emergencies, natural disasters, power outages and internet or mobile network disruptions.</p>
+  <div class="notice">
+    <strong class="lang-es">Principio fundamental:</strong>
+    <strong class="lang-en">Core principle:</strong>
+    <span class="lang-es">ninguna tecnología debe presentarse como infalible. Toda capacidad debe demostrarse mediante pruebas.</span>
+    <span class="lang-en">no technology should be presented as infallible. Every capability must be demonstrated through testing.</span>
+  </div>
+  <p class="small">Estado / Status: <span class="status">FASE DE DISEÑO Y VALIDACIÓN / DESIGN AND VALIDATION</span></p>
+</section>
+
+<section id="objetivo">
+  <h2>02 · <span class="lang-es">Objetivos</span><span class="lang-en">Objectives</span></h2>
+  <div class="grid">
+    <div class="card">
+      <h3>01 · <span class="lang-es">Comunicación</span><span class="lang-en">Communication</span></h3>
+      <p class="lang-es">Permitir el intercambio de mensajes incluso cuando no exista conexión a internet, dentro de las capacidades reales de cada tecnología.</p>
+      <p class="lang-en">Enable messaging even when internet access is unavailable, within each technology's actual capabilities.</p>
+    </div>
+    <div class="card">
+      <h3>02 · <span class="lang-es">Auxilio</span><span class="lang-en">Assistance</span></h3>
+      <p class="lang-es">Facilitar solicitudes de ayuda, coordinación y difusión de información verificada.</p>
+      <p class="lang-en">Support requests for help, coordination and distribution of verified information.</p>
+    </div>
+    <div class="card">
+      <h3>03 · <span class="lang-es">Compatibilidad</span><span class="lang-en">Compatibility</span></h3>
+      <p class="lang-es">Investigar soluciones para Android, iPhone, Windows, macOS y Linux.</p>
+      <p class="lang-en">Research solutions for Android, iPhone, Windows, macOS and Linux.</p>
+    </div>
+    <div class="card">
+      <h3>04 · <span class="lang-es">Autonomía</span><span class="lang-en">Autonomy</span></h3>
+      <p class="lang-es">Reducir la dependencia de un único proveedor, servidor o infraestructura.</p>
+      <p class="lang-en">Reduce dependence on a single provider, server or infrastructure.</p>
+    </div>
+  </div>
+</section>
+
+<section id="tecnologia">
+  <h2>03 · <span class="lang-es">Tecnologías candidatas</span><span class="lang-en">Candidate technologies</span></h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Jami</h3>
+      <span class="tag">Android</span><span class="tag">iOS</span><span class="tag">PC</span>
+      <p class="lang-es">Mensajería descentralizada. Investigar y probar su modo de red local sin internet.</p>
+      <p class="lang-en">Decentralized messaging. Investigate and test its local network mode without internet.</p>
+      <a href="https://jami.net/" target="_blank" rel="noopener">Sitio oficial / Official website</a>
+    </div>
+    <div class="card">
+      <h3>SimpleX</h3>
+      <span class="tag">Android</span><span class="tag">iOS</span><span class="tag">PC</span>
+      <p class="lang-es">Alternativa orientada a privacidad. No asumir funcionamiento offline: requiere infraestructura de retransmisión.</p>
+      <p class="lang-en">Privacy-focused alternative. Do not assume offline operation: relay infrastructure is required.</p>
+      <a href="https://simplex.chat/" target="_blank" rel="noopener">Sitio oficial / Official website</a>
+    </div>
+    <div class="card">
+      <h3>Briar</h3>
+      <span class="tag">Android</span>
+      <p class="lang-es">Comunicación local mediante Bluetooth o Wi-Fi cuando no hay internet. No ofrece la misma compatibilidad con iPhone y PC.</p>
+      <p class="lang-en">Local communication through Bluetooth or Wi-Fi when internet is unavailable. It does not provide the same compatibility with iPhone and PC.</p>
+      <a href="https://briarproject.org/" target="_blank" rel="noopener">Sitio oficial / Official website</a>
+    </div>
+    <div class="card">
+      <h3>Delta Chat</h3>
+      <span class="tag">Android</span><span class="tag">iOS</span><span class="tag">PC</span>
+      <p class="lang-es">Mensajería basada en correo electrónico. No debe considerarse una solución offline universal.</p>
+      <p class="lang-en">Email-based messaging. It should not be considered a universal offline solution.</p>
+      <a href="https://delta.chat/" target="_blank" rel="noopener">Sitio oficial / Official website</a>
+    </div>
+  </div>
+  <p class="small lang-es">Las aplicaciones son candidatas de investigación, no integraciones confirmadas. Verificar versiones, disponibilidad y funciones antes de adoptarlas.</p>
+  <p class="small lang-en">These applications are research candidates, not confirmed integrations. Verify versions, availability and features before adoption.</p>
+</section>
+
+<section id="protocolos">
+  <h2>04 · <span class="lang-es">Arquitectura de comunicación</span><span class="lang-en">Communication architecture</span></h2>
+  <div class="grid">
+    <div class="card">
+      <h3>RICA-01 · LAN</h3>
+      <p class="lang-es">Red local: dispositivos conectados al mismo router o punto de acceso, aunque este no tenga internet.</p>
+      <p class="lang-en">Local network: devices connected to the same router or access point, even without internet access.</p>
+    </div>
+    <div class="card">
+      <h3>RICA-02 · P2P</h3>
+      <p class="lang-es">Comunicación directa entre dispositivos compatibles, sin depender de un servidor central.</p>
+      <p class="lang-en">Direct communication between compatible devices without relying on a central server.</p>
+    </div>
+    <div class="card">
+      <h3>RICA-03 · MESH</h3>
+      <p class="lang-es">Red de nodos que retransmiten mensajes para ampliar el alcance. Debe probarse compatibilidad entre plataformas.</p>
+      <p class="lang-en">A network of nodes that relay messages to extend range. Cross-platform compatibility must be tested.</p>
+    </div>
+    <div class="card">
+      <h3>RICA-04 · RADIO</h3>
+      <p class="lang-es">Evaluar sistemas de radio independientes como respaldo, considerando regulación, alcance y equipos autorizados.</p>
+      <p class="lang-en">Evaluate independent radio systems as backup, considering regulation, range and authorized equipment.</p>
+    </div>
+  </div>
+  <div class="notice">
+    <strong class="lang-es">Límite técnico:</strong><strong class="lang-en">Technical limitation:</strong>
+    <span class="lang-es"> Bluetooth, Wi-Fi Direct y redes mesh no funcionan de forma idéntica en Android, iOS y PC. Algunas funciones dependen del sistema, permisos y hardware.</span>
+    <span class="lang-en"> Bluetooth, Wi-Fi Direct and mesh networks do not work identically on Android, iOS and PC. Some features depend on the operating system, permissions and hardware.</span>
+  </div>
+</section>
+
+<section id="seguridad">
+  <h2>05 · <span class="lang-es">Seguridad y privacidad</span><span class="lang-en">Security and privacy</span></h2>
+  <ul class="lang-es">
+    <li>Cifrado de extremo a extremo cuando esté disponible y verificado.</li>
+    <li>Identidad comprobada mediante mecanismos seguros, sin publicar datos personales.</li>
+    <li>Consentimiento explícito para compartir ubicación.</li>
+    <li>Minimización de información almacenada.</li>
+    <li>Protección de dispositivos, copias de seguridad y recuperación de cuentas.</li>
+    <li>Procedimientos contra suplantación, manipulación y mensajes falsos.</li>
+    <li>No divulgar públicamente refugios, ubicaciones sensibles ni datos de personas vulnerables.</li>
+  </ul>
+  <ul class="lang-en">
+    <li>End-to-end encryption whenever available and verified.</li>
+    <li>Identity verification through secure mechanisms without publishing personal data.</li>
+    <li>Explicit consent before sharing location.</li>
+    <li>Minimize stored information.</li>
+    <li>Protect devices, backups and account recovery.</li>
+    <li>Procedures against impersonation, manipulation and false messages.</li>
+    <li>Never publicly disclose shelters, sensitive locations or vulnerable people's data.</li>
+  </ul>
+  <p class="small lang-es">El cifrado no protege un teléfono comprometido, una captura de pantalla ni a una persona que comparte voluntariamente sus claves.</p>
+  <p class="small lang-en">Encryption does not protect a compromised phone, a screenshot or someone who voluntarily shares their keys.</p>
+</section>
+
+<section id="pruebas">
+  <h2>06 · <span class="lang-es">Plan de validación</span><span class="lang-en">Validation plan</span></h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Prueba / Test</th>
+        <th>Resultado / Result</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Android ↔ Android sin internet</td><td>Pendiente / Pending</td></tr>
+      <tr><td>Android ↔ iPhone sin internet</td><td>Pendiente / Pending</td></tr>
+      <tr><td>Android ↔ PC sin internet</td><td>Pendiente / Pending</td></tr>
+      <tr><td>iPhone ↔ PC sin internet</td><td>Pendiente / Pending</td></tr>
+      <tr><td>Entrega de mensajes tras reconexión</td><td>Pendiente / Pending</td></tr>
+      <tr><td>Envío de archivos</td><td>Pendiente / Pending</td></tr>
+      <tr><td>Verificación de identidad y cifrado</td><td>Pendiente / Pending</td></tr>
+      <tr><td>Prueba de red mesh</td><td>Pendiente / Pending</td></tr>
+    </tbody>
+  </table>
+  <p class="small lang-es">No marcar una prueba como aprobada hasta registrar dispositivo, versión, configuración, fecha y evidencia reproducible.</p>
+  <p class="small lang-en">Do not mark a test as passed until device, version, configuration, date and reproducible evidence have been recorded.</p>
+</section>
+
+<section id="gobernanza">
+  <h2>07 · <span class="lang-es">Principios de operación</span><span class="lang-en">Operating principles</span></h2>
+  <ul class="lang-es">
+    <li>La participación siempre es voluntaria.</li>
+    <li>Nadie está obligado a instalar una aplicación específica.</li>
+    <li>La información de emergencia debe distinguir hechos, reportes y datos no confirmados.</li>
+    <li>La red no sustituye a los servicios de emergencia ni a la asistencia profesional.</li>
+    <li>La tecnología debe servir a las personas, nunca controlarlas.</li>
+  </ul>
+  <ul class="lang-en">
+    <li>Participation is always voluntary.</li>
+    <li>No one is required to install a specific application.</li>
+    <li>Emergency information must distinguish facts, reports and unconfirmed data.</li>
+    <li>The network does not replace emergency services or professional assistance.</li>
+    <li>Technology must serve people, never control them.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>08 · E-HA-RAH</h2>
+  <p class="lang-es">Crear sin imponer. Guiar sin absorber. Proteger sin someter. Investigar sin inventar. Comunicar para cuidar la vida.</p>
+  <p class="lang-en">Create without imposing. Guide without absorbing. Protect without dominating. Research without inventing. Communicate to protect life.</p>
+  <div class="notice">
+    <strong>WE ARE BELOVED · DIFFERENT · ONE FIELD</strong>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>E-HA-RAH · RICA</p>
+  <p class="lang-es">Documento de investigación. Versión inicial 1.0 · 15 diciembre 2026</p>
+  <p class="lang-en">Research document. Initial version 1.0 · December 15, 2026</p>
+  <p>Con corazón por delante, pies en la tierra y mente imaginando.</p>
+</footer>
+
+<script>
+function toggleLanguage() {
+  const isEnglish = document.body.classList.toggle('english');
+  document.documentElement.lang = isEnglish ? 'en' : 'es';
+  document.getElementById('languageButton').textContent =
+    isEnglish ? 'ES / EN' : 'EN / ES';
+}
+</script>
+</body>
+</html>
