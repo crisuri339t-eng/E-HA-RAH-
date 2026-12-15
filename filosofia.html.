@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0B1F3A">
+  <meta name="description" content="E-HA-RAH: filosofía, amor, ciencia, espiritualidad, tecnología y naturaleza.">
+  <title>Filosofía | E-HA-RAH</title>
+  <style>
+    :root {
+      --navy: #071427;
+      --blue: #0B1F3A;
+      --gold: #D4AF37;
+      --white: #F5F3EC;
+      --muted: #C3CBD5;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Georgia, serif;
+      background: var(--navy);
+      color: var(--white);
+      line-height: 1.75;
+    }
+
+    header {
+      text-align: center;
+      padding: 65px 20px 45px;
+      background: linear-gradient(145deg, #102849, #071427);
+      border-bottom: 1px solid rgba(212,175,55,.35);
+    }
+
+    .symbol {
+      color: var(--gold);
+      font-size: 35px;
+      margin-bottom: 12px;
+    }
+
+    h1, h2, h3 { color: var(--gold); }
+
+    h1 {
+      font-size: clamp(32px, 7vw, 48px);
+      letter-spacing: 4px;
+      margin: 0;
+    }
+
+    header p {
+      color: var(--muted);
+      letter-spacing: 2px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 18px;
+      padding: 18px 12px;
+      background: #0B1F3A;
+      border-bottom: 1px solid rgba(212,175,55,.2);
+    }
+
+    nav a {
+      color: var(--white);
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover { color: var(--gold); }
+
+    main {
+      width: min(900px, 90%);
+      margin: 45px auto;
+    }
+
+    section {
+      margin: 0 0 38px;
+      padding: 25px;
+      background: rgba(16,40,73,.55);
+      border: 1px solid rgba(212,175,55,.17);
+      border-radius: 14px;
+    }
+
+    h2 { font-size: 25px; }
+
+    .quote {
+      text-align: center;
+      color: var(--gold);
+      font-size: 22px;
+      font-style: italic;
+      padding: 25px 12px;
+    }
+
+    .principle {
+      border-left: 3px solid var(--gold);
+      padding-left: 17px;
+      margin: 20px 0;
+    }
+
+    .language {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 25px;
+    }
+
+    button {
+      background: transparent;
+      color: var(--gold);
+      border: 1px solid var(--gold);
+      padding: 9px 20px;
+      border-radius: 25px;
+      cursor: pointer;
+    }
+
+    button.active, button:hover {
+      background: var(--gold);
+      color: var(--navy);
+    }
+
+    footer {
+      text-align: center;
+      padding: 35px 15px;
+      color: var(--muted);
+      border-top: 1px solid rgba(212,175,55,.25);
+      font-size: 13px;
+    }
+
+    footer strong { color: var(--gold); }
+
+    [hidden] { display: none !important; }
+
+    @media(max-width:600px) {
+      section { padding: 20px; }
+      nav { gap: 13px; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="symbol">☼</div>
+  <h1>E-HA-RAH</h1>
+  <p data-es="FILOSOFÍA · UNA VISIÓN INTERDEPENDIENTE"
+     data-en="PHILOSOPHY · AN INTERDEPENDENT VISION">
+     FILOSOFÍA · UNA VISIÓN INTERDEPENDIENTE
+  </p>
+  <div class="language">
+    <button class="active" onclick="setLanguage('es')" id="esBtn">ES</button>
+    <button onclick="setLanguage('en')" id="enBtn">EN</button>
+  </div>
+</header>
+
+<nav>
+  <a href="index.html" data-es="Inicio" data-en="Home">Inicio</a>
+  <a href="filosofia.html" data-es="Filosofía" data-en="Philosophy">Filosofía</a>
+  <a href="declaracion.html" data-es="Declaración" data-en="Declaration">Declaración</a>
+  <a href="proyectos.html" data-es="Proyectos" data-en="Projects">Proyectos</a>
+  <a href="biblioteca.html" data-es="Biblioteca" data-en="Library">Biblioteca</a>
+</nav>
+
+<main>
+
+  <section>
+    <h2 data-es="Nuestra visión" data-en="Our vision">Nuestra visión</h2>
+    <p data-es="E-HA-RAH nace de una visión: explorar, aprender y construir sin imponer. Buscamos integrar conocimiento, conciencia, tecnología y naturaleza desde el respeto a la diversidad de la vida."
+       data-en="E-HA-RAH grows from a vision: to explore, learn and build without imposing. We seek to integrate knowledge, awareness, technology and nature while respecting the diversity of life.">
+       E-HA-RAH nace de una visión: explorar, aprender y construir sin imponer. Buscamos integrar conocimiento, conciencia, tecnología y naturaleza desde el respeto a la diversidad de la vida.
+    </p>
+  </section>
+
+  <section>
+    <h2 data-es="El amor como principio fundamental" data-en="Love as a fundamental principle">El amor como principio fundamental</h2>
+    <p data-es="El amor no es solamente un sentimiento romántico. También es una manera de relacionarnos con la existencia: reconocer la dignidad de los demás, respetar las diferencias, cuidar la vida y actuar con responsabilidad."
+       data-en="Love is not only a romantic feeling. It is also a way of relating to existence: recognizing the dignity of others, respecting differences, caring for life and acting responsibly.">
+       El amor no es solamente un sentimiento romántico. También es una manera de relacionarnos con la existencia: reconocer la dignidad de los demás, respetar las diferencias, cuidar la vida y actuar con responsabilidad.
+    </p>
+    <p data-es="Amar no significa aceptar el abuso ni renunciar a nuestros límites. La compasión también puede ser firme."
+       data-en="Love does not mean accepting abuse or abandoning our boundaries. Compassion can also be firm.">
+       Amar no significa aceptar el abuso ni renunciar a nuestros límites. La compasión también puede ser firme.
+    </p>
+    <div class="quote"
+      data-es="El amor no sustituye al conocimiento: le da una razón para servir."
+      data-en="Love does not replace knowledge: it gives knowledge a reason to serve.">
+      El amor no sustituye al conocimiento: le da una razón para servir.
+    </div>
+  </section>
+
+  <section>
+    <h2 data-es="Cinco ejes de nuestra filosofía" data-en="Five pillars of our philosophy">Cinco ejes de nuestra filosofía</h2>
+
+    <div class="principle">
+      <h3 data-es="1. Ciencia" data-en="1. Science">1. Ciencia</h3>
+      <p data-es="Observar, investigar, experimentar y verificar. Mantener la disposición de corregir nuestras ideas cuando aparecen nuevas evidencias."
+         data-en="Observe, investigate, experiment and verify. Remain willing to correct our ideas when new evidence emerges.">
+         Observar, investigar, experimentar y verificar. Mantener la disposición de corregir nuestras ideas cuando aparecen nuevas evidencias.
+      </p>
+    </div>
+
+    <div class="principle">
+      <h3 data-es="2. Espíritu" data-en="2. Spirit">2. Espíritu</h3>
+      <p data-es="Explorar el sentido de la existencia mediante el amor, la compasión, la humildad y el respeto a los distintos caminos personales."
+         data-en="Explore the meaning of existence through love, compassion, humility and respect for different personal paths.">
+         Explorar el sentido de la existencia mediante el amor, la compasión, la humildad y el respeto a los distintos caminos personales.
+      </p>
+    </div>
+
+    <div class="principle">
+      <h3 data-es="3. Holismo" data-en="3. Holism">3. Holismo</h3>
+      <p data-es="Comprender que las personas, las sociedades y los ecosistemas están relacionados. Ningún fenómeno complejo merece una explicación simplista."
+         data-en="Understand that people, societies and ecosystems are interconnected. No complex phenomenon deserves a simplistic explanation.">
+         Comprender que las personas, las sociedades y los ecosistemas están relacionados. Ningún fenómeno complejo merece una explicación simplista.
+      </p>
+    </div>
+
+    <div class="principle">
+      <h3 data-es="4. Tecnología" data-en="4. Technology">4. Tecnología</h3>
+      <p data-es="Crear herramientas accesibles, seguras y responsables que resuelvan problemas reales y estén al servicio de las personas."
+         data-en="Create accessible, safe and responsible tools that solve real problems and serve people.">
+         Crear herramientas accesibles, seguras y responsables que resuelvan problemas reales y estén al servicio de las personas.
+      </p>
+    </div>
+
+    <div class="principle">
+      <h3 data-es="5. Naturaleza" data-en="5. Nature">5. Naturaleza</h3>
+      <p data-es="Reconocer nuestra interdependencia con los seres vivos y el planeta. Toda acción tiene consecuencias."
+         data-en="Recognize our interdependence with living beings and the planet. Every action has consequences.">
+         Reconocer nuestra interdependencia con los seres vivos y el planeta. Toda acción tiene consecuencias.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2 data-es="Libertad de pensamiento" data-en="Freedom of thought">Libertad de pensamiento</h2>
+    <p data-es="Ninguna pregunta honesta debe avergonzarnos. Ninguna creencia debe imponerse. Las experiencias personales merecen respeto, y las afirmaciones sobre el mundo deben poder examinarse con evidencia."
+       data-en="No honest question should bring shame. No belief should be imposed. Personal experiences deserve respect, and claims about the world should be open to examination through evidence.">
+       Ninguna pregunta honesta debe avergonzarnos. Ninguna creencia debe imponerse. Las experiencias personales merecen respeto, y las afirmaciones sobre el mundo deben poder examinarse con evidencia.
+    </p>
+    <p data-es="El conocimiento permanece abierto a revisión. Reconocer un error no es una derrota: es parte de aprender."
+       data-en="Knowledge remains open to revision. Recognizing an error is not defeat: it is part of learning.">
+       El conocimiento permanece abierto a revisión. Reconocer un error no es una derrota: es parte de aprender.
+    </p>
+  </section>
+
+  <section>
+    <h2 data-es="Nuestra responsabilidad" data-en="Our responsibility">Nuestra responsabilidad</h2>
+    <div class="quote"
+      data-es="Ninguna creencia debe estar por encima de la dignidad humana, y ninguna tecnología debe estar por encima de la vida."
+      data-en="No belief should stand above human dignity, and no technology should stand above life.">
+      Ninguna creencia debe estar por encima de la dignidad humana, y ninguna tecnología debe estar por encima de la vida.
+    </div>
+    <p data-es="Crear sin imponer. Guiar sin absorber. Proteger sin dominar. Defender sin vengarse. Construir sin someter."
+       data-en="Create without imposing. Guide without absorbing. Protect without dominating. Defend without revenge. Build without subjugating.">
+       Crear sin imponer. Guiar sin absorber. Proteger sin dominar. Defender sin vengarse. Construir sin someter.
+    </p>
+  </section>
+
+  <section>
+    <h2 data-es="Una invitación" data-en="An invitation">Una invitación</h2>
+    <p data-es="Investigar, crear, dialogar, aprender de los errores y colaborar. No buscamos uniformidad, sino una convivencia donde las diferencias puedan encontrarse sin perder su identidad."
+       data-en="Investigate, create, dialogue, learn from mistakes and collaborate. We do not seek uniformity, but a way of living together where differences can meet without losing their identity.">
+       Investigar, crear, dialogar, aprender de los errores y colaborar. No buscamos uniformidad, sino una convivencia donde las diferencias puedan encontrarse sin perder su identidad.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <strong>WE ARE BELOVED · WE ARE DIFFERENT · WE ARE E-HA-RAH</strong>
+  <p>© E-HA-RAH · New Earth Enterprise</p>
+</footer>
+
+<script>
+  function setLanguage(lang) {
+    document.documentElement.lang = lang;
+
+    document.querySelectorAll("[data-es]").forEach(el => {
+      el.textContent = el.getAttribute("data-" + lang);
+    });
+
+    document.getElementById("esBtn").classList.toggle("active", lang === "es");
+    document.getElementById("enBtn").classList.toggle("active", lang === "en");
+  }
+</script>
+
+</body>
+</html>
