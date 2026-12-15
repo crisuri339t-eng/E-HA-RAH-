@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -12,7 +11,16 @@
 <body>
 
 <header class="header">
-  <a href="#inicio" class="brand">E-HA-RAH</a>
+  <a href="#inicio" class="brand">
+    <!-- Mini emblema en el header -->
+    <svg class="brand-icon" viewBox="0 0 64 64" width="28" height="28" fill="none" aria-hidden="true">
+      <circle cx="32" cy="32" r="28" stroke="#E2B26B" stroke-width="2" stroke-opacity="0.7"/>
+      <circle cx="32" cy="32" r="18" stroke="#64D2FF" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <path d="M32 8L36 28L56 32L36 36L32 56L28 36L8 32L28 28L32 8Z" fill="#E2B26B"/>
+      <circle cx="32" cy="32" r="4" fill="#0B1F3A"/>
+    </svg>
+    <span>E-HA-RAH</span>
+  </a>
 
   <nav aria-label="Navegación principal">
     <a href="#vision" data-es="Visión" data-en="Vision">Visión</a>
@@ -26,7 +34,7 @@
 
   <button id="language-toggle" class="lang-toggle"
           type="button" aria-label="Change language">
-    ES | EN
+    🌐 ES | EN
   </button>
 </header>
 
@@ -47,14 +55,66 @@
       Desarrollo al servicio de la vida.
     </p>
 
-    <a class="button" href="#vision"
-       data-es="Descubre nuestra visión"
-       data-en="Discover our vision">
-      Descubre nuestra visión
-    </a>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#vision"
+         data-es="Descubre nuestra visión"
+         data-en="Discover our vision">
+        Descubre nuestra visión
+      </a>
+
+      <a class="button button-secondary" href="#proyectos"
+         data-es="Explorar proyectos"
+         data-en="Explore projects">
+        Explorar proyectos
+      </a>
+    </div>
   </div>
 
-  <div class="sun-symbol" aria-hidden="true">✺</div>
+  <!-- Logo principal reemplazando al asterisco -->
+  <div class="hero-logo" aria-label="Emblema E-HA-RAH">
+    <svg class="eharah-emblem" viewBox="0 0 260 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#FFE2A8" stop-opacity="0.95"/>
+          <stop offset="45%" stop-color="#E2B26B" stop-opacity="0.35"/>
+          <stop offset="100%" stop-color="#0B1F3A" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#F7D794"/>
+          <stop offset="50%" stop-color="#E2B26B"/>
+          <stop offset="100%" stop-color="#B8833A"/>
+        </linearGradient>
+        <linearGradient id="cyanGrad" x1="100%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#7EE8FA"/>
+          <stop offset="100%" stop-color="#2E86AB"/>
+        </linearGradient>
+      </defs>
+
+      <!-- Resplandor de fondo -->
+      <circle cx="130" cy="130" r="115" fill="url(#coreGlow)"/>
+
+      <!-- Órbita exterior -->
+      <circle cx="130" cy="130" r="112" stroke="url(#goldGrad)" stroke-width="1.5" stroke-opacity="0.55"/>
+      <circle cx="130" cy="130" r="96" stroke="url(#cyanGrad)" stroke-width="1.2" stroke-dasharray="6 6" stroke-opacity="0.75"/>
+
+      <!-- Geometría sagrada / Estrella de 8 puntas -->
+      <path d="M130 22L144 116L238 130L144 144L130 238L116 144L22 130L116 116L130 22Z"
+            fill="url(#goldGrad)" fill-opacity="0.9"/>
+      <path d="M62 62L130 118L198 62L142 130L198 198L130 142L62 198L118 130L62 62Z"
+            stroke="url(#cyanGrad)" stroke-width="1.6" fill="#0B1F3A" fill-opacity="0.35"/>
+
+      <!-- Anillo central y núcleo -->
+      <circle cx="130" cy="130" r="26" fill="#0B1F3A" stroke="url(#goldGrad)" stroke-width="2.5"/>
+      <circle cx="130" cy="130" r="10" fill="url(#goldGrad)"/>
+      <circle cx="130" cy="130" r="4" fill="#FFFFFF"/>
+
+      <!-- Puntos cardinales orbitales -->
+      <circle cx="130" cy="18" r="3.5" fill="#F7D794"/>
+      <circle cx="242" cy="130" r="3.5" fill="#F7D794"/>
+      <circle cx="130" cy="242" r="3.5" fill="#F7D794"/>
+      <circle cx="18" cy="130" r="3.5" fill="#F7D794"/>
+    </svg>
+  </div>
 </section>
 
 <section id="vision" class="section">
@@ -219,7 +279,7 @@
     comprometidos con un futuro mejor.
   </p>
 
-  <a class="button" href="mailto:e.ha.rah.newearth@gmail.com"
+  <a class="button button-primary" href="mailto:e.ha.rah.newearth@gmail.com"
      data-es="Contacto" data-en="Contact">
     Contacto
   </a>
