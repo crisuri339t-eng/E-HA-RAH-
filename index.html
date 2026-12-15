@@ -261,6 +261,50 @@
   </p>
   <p>WE ARE BELOVED · WE ARE DIFFERENT · WE ARE E-HA-RAH</p>
 </footer>
+<script>
+  (() => {
+    const reggaeBtn = document.getElementById('reggae-toggle');
+    if (!reggaeBtn) return;
+
+    const label = reggaeBtn.querySelector('span') || reggaeBtn;
+    const tracks = [
+      'reggae1.mp3',
+      'reggae.mp3'
+    ];
+
+    let currentIndex = 0;
+    const player = new Audio(tracks[currentIndex]);
+    player.preload = 'none';
+
+    function updateButtonState(isPlaying) {
+      reggaeBtn.setAttribute('aria-pressed', String(isPlaying));
+      label.textContent = isPlaying ? 'Reggae: ON' : 'Reggae: OFF';
+    }
+
+    player.addEventListener('ended', () => {
+      currentIndex = (currentIndex + 1) % tracks.length;
+      player.src = tracks[currentIndex];
+      player.play().catch((err) => {
+        console.error('No se pudo avanzar de pista:', err);
+        updateButtonState(false);
+      });
+    });
+
+    reggaeBtn.addEventListener('click', () => {
+      if (player.paused) {
+        player.play().then(() => {
+          updateButtonState(true);
+        }).catch((err) => {
+          console.error('No se pudo reproducir el audio:', err);
+          updateButtonState(false);
+        });
+      } else {
+        player.pause();
+        updateButtonState(false);
+      }
+    });
+  })();
+</script>
 
 <script src="script.js"></script>
 </body>
