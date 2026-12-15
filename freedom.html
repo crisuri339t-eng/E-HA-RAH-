@@ -3,309 +3,501 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#091526">
-  <meta name="description" content="E-HA-RAH Freedom — Mujeres: Madres, Hijas, Hermanas. Libertad, dignidad y las estructuras del control.">
+  <meta name="theme-color" content="#07111f">
   <title>Freedom | E-HA-RAH</title>
-  <link rel="stylesheet" href="style.css">
   <style>
-    /* Estilos dedicados para Freedom */
-    .freedom-page {
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+      line-height: 1.7;
+      color: #eef4fc;
       background:
-        radial-gradient(circle at 82% 18%, rgba(244, 185, 96, 0.14), transparent 36%),
-        radial-gradient(circle at 18% 72%, rgba(118, 92, 214, 0.14), transparent 40%),
-        #091526;
+        radial-gradient(circle at 85% 12%, rgba(245, 190, 95, 0.16), transparent 34%),
+        radial-gradient(circle at 12% 75%, rgba(72, 185, 255, 0.14), transparent 38%),
+        linear-gradient(180deg, #07111f 0%, #0b192e 55%, #07101c 100%);
       min-height: 100vh;
     }
 
-    .freedom-container {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 3rem 5% 4.5rem;
+    /* Barra superior con botones bien visibles */
+    .fr-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      padding: 0.85rem 4%;
+      background: rgba(6, 15, 28, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(245, 190, 95, 0.35);
     }
 
-    .freedom-banner {
-      text-align: center;
-      margin-bottom: 2.5rem;
+    .fr-brand {
+      color: #f8d68d;
+      text-decoration: none;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      font-size: 1.05rem;
     }
 
-    .freedom-badge {
-      display: inline-block;
-      padding: 0.32rem 0.9rem;
-      border-radius: 999px;
-      font-size: 0.76rem;
+    .fr-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .fr-nav a {
+      text-decoration: none;
+      color: #f2f6fc;
+      font-size: 0.86rem;
+      font-weight: 600;
+      padding: 0.42rem 0.82rem;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      transition: all 0.2s ease;
+    }
+
+    .fr-nav a:hover,
+    .fr-nav a.is-active {
+      color: #07111f;
+      background: #f8d68d;
+      border-color: #f8d68d;
+    }
+
+    .fr-actions {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .fr-btn {
+      cursor: pointer;
+      font-size: 0.84rem;
       font-weight: 700;
-      letter-spacing: 0.18em;
+      padding: 0.45rem 0.92rem;
+      border-radius: 999px;
+      transition: all 0.2s ease;
+    }
+
+    .fr-btn-lang {
+      background: linear-gradient(135deg, #f8d68d, #e0aa52);
+      color: #07111f;
+      border: 1px solid #ffe7b3;
+    }
+
+    .fr-btn-reggae {
+      background: rgba(100, 210, 255, 0.14);
+      color: #7ee3ff;
+      border: 1px solid rgba(126, 227, 255, 0.65);
+    }
+
+    .fr-btn-reggae.playing {
+      background: #7ee3ff;
+      color: #07111f;
+    }
+
+    /* Contenedor principal */
+    .fr-wrap {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 2.2rem 4% 4rem;
+    }
+
+    /* Encabezado superior con foto compacta y elegante */
+    .fr-top-hero {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 1.8rem;
+      align-items: center;
+      background: rgba(15, 31, 56, 0.78);
+      border: 1px solid rgba(245, 190, 95, 0.28);
+      border-radius: 20px;
+      padding: 1.8rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.4);
+    }
+
+    .fr-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
       text-transform: uppercase;
-      color: #F7D794;
-      background: rgba(226, 178, 107, 0.14);
-      border: 1px solid rgba(226, 178, 107, 0.4);
+      color: #7ee3ff;
+      margin-bottom: 0.55rem;
+    }
+
+    .fr-top-hero h1 {
+      font-size: clamp(1.55rem, 3.2vw, 2.25rem);
+      line-height: 1.18;
+      color: #ffffff;
+      margin-bottom: 0.75rem;
+    }
+
+    .fr-top-hero p {
+      color: #c8d7eb;
+      font-size: 0.98rem;
       margin-bottom: 1rem;
     }
 
-    .freedom-banner h1 {
-      font-size: clamp(2rem, 4.6vw, 3.15rem);
-      line-height: 1.15;
-      letter-spacing: 0.02em;
-      color: #FFFFFF;
-      margin-bottom: 0.9rem;
-    }
-
-    .freedom-lead {
-      max-width: 720px;
-      margin: 0 auto 1.5rem;
-      color: #C8D6EA;
-      font-size: 1.08rem;
-    }
-
-    .freedom-mantra {
-      display: inline-block;
-      padding: 0.85rem 1.4rem;
-      border-radius: 10px;
-      background: rgba(16, 33, 58, 0.85);
-      border-left: 3px solid #E2B26B;
-      color: #F7D794;
+    .fr-mini-motto {
+      font-size: 0.9rem;
       font-weight: 600;
-      font-size: 0.98rem;
+      color: #f8d68d;
+      padding: 0.65rem 0.9rem;
+      border-left: 3px solid #f8d68d;
+      background: rgba(7, 17, 31, 0.55);
+      border-radius: 0 8px 8px 0;
     }
 
-    /* Marco elegante para la foto 38254.png */
-    .freedom-photo-card {
-      margin: 2.2rem 0 3rem;
-      border-radius: 20px;
-      padding: 0.85rem;
-      background: linear-gradient(
-        145deg,
-        rgba(247, 215, 148, 0.35),
-        rgba(100, 210, 255, 0.18),
-        rgba(145, 108, 232, 0.25)
-      );
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
-    }
-
-    .freedom-photo-frame {
+    /* Imagen al principio, tamaño contenido */
+    .fr-photo-box {
+      max-width: 390px;
+      width: 100%;
+      margin: 0 auto;
       border-radius: 14px;
       overflow: hidden;
-      background: #07101d;
+      border: 1.5px solid rgba(248, 214, 141, 0.45);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+      background: #060e19;
     }
 
-    .freedom-photo-frame img {
+    .fr-photo-box img {
       display: block;
       width: 100%;
       height: auto;
-      object-fit: contain;
+      object-fit: cover;
     }
 
-    .freedom-caption {
-      padding: 1rem 1.25rem 0.5rem;
-      text-align: center;
-      color: #E8EEF7;
-      font-size: 0.96rem;
-      letter-spacing: 0.02em;
-    }
-
-    /* Bloques de contenido */
-    .freedom-block {
-      background: rgba(15, 31, 55, 0.78);
-      border: 1px solid rgba(226, 178, 107, 0.2);
+    /* Tarjetas de secciones */
+    .fr-card {
+      background: rgba(13, 27, 49, 0.82);
+      border: 1px solid rgba(255, 255, 255, 0.11);
       border-radius: 16px;
-      padding: 2rem;
-      margin-bottom: 1.75rem;
-      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25);
+      padding: 1.65rem;
+      margin-bottom: 1.35rem;
     }
 
-    .freedom-block h2 {
-      font-size: clamp(1.3rem, 2.5vw, 1.7rem);
-      color: #F7D794;
-      margin-bottom: 1rem;
-      letter-spacing: 0.02em;
+    .fr-card h2 {
+      font-size: 1.25rem;
+      color: #f8d68d;
+      margin-bottom: 0.75rem;
     }
 
-    .freedom-block p {
-      color: #DCE6F4;
-      margin-bottom: 1rem;
-      font-size: 1.02rem;
+    .fr-card p {
+      color: #dce7f5;
+      margin-bottom: 0.8rem;
+      font-size: 0.98rem;
     }
 
-    .freedom-block p:last-child {
+    .fr-card p:last-child {
       margin-bottom: 0;
     }
 
-    .freedom-list {
-      margin: 1rem 0 1.2rem 1.35rem;
-      color: #DCE6F4;
+    .fr-card ul {
+      margin: 0.6rem 0 0.9rem 1.25rem;
+      color: #dce7f5;
     }
 
-    .freedom-list li {
-      margin-bottom: 0.65rem;
+    .fr-card li {
+      margin-bottom: 0.45rem;
     }
 
-    .freedom-list li::marker {
-      color: #E2B26B;
-    }
-
-    .freedom-quote {
-      margin: 1.25rem 0;
-      padding: 1rem 1.3rem;
+    .fr-highlight {
+      margin-top: 0.85rem;
+      padding: 0.85rem 1.1rem;
       border-radius: 10px;
-      background: rgba(226, 178, 107, 0.1);
-      border: 1px solid rgba(226, 178, 107, 0.3);
-      color: #FFFFFF;
+      background: rgba(248, 214, 141, 0.11);
+      border: 1px solid rgba(248, 214, 141, 0.32);
+      color: #ffffff;
       font-weight: 600;
     }
 
-    .freedom-sanctuary {
-      background: linear-gradient(
-        135deg,
-        rgba(20, 44, 77, 0.92),
-        rgba(14, 28, 52, 0.95)
-      );
-      border-color: rgba(100, 210, 255, 0.35);
-    }
-
-    .freedom-cta-row {
+    .fr-bottom-btns {
       display: flex;
       flex-wrap: wrap;
-      gap: 1rem;
-      margin-top: 2rem;
+      gap: 0.85rem;
+      margin-top: 1.8rem;
     }
 
-    @media (max-width: 640px) {
-      .freedom-block {
-        padding: 1.4rem;
+    .fr-action-link {
+      text-decoration: none;
+      padding: 0.78rem 1.45rem;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: transform 0.2s ease;
+    }
+
+    .fr-action-link:hover {
+      transform: translateY(-2px);
+    }
+
+    .fr-link-gold {
+      background: linear-gradient(135deg, #f8d68d, #e0aa52);
+      color: #07111f;
+    }
+
+    .fr-link-cyan {
+      background: rgba(126, 227, 255, 0.14);
+      color: #7ee3ff;
+      border: 1px solid #7ee3ff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 4%;
+      border-top: 1px solid rgba(248, 214, 141, 0.2);
+      color: #9fb2cc;
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 760px) {
+      .fr-top-hero {
+        grid-template-columns: 1fr;
+        padding: 1.35rem;
       }
-      .freedom-photo-card {
-        padding: 0.5rem;
+      .fr-photo-box {
+        order: -1;
+        max-width: 340px;
       }
     }
   </style>
 </head>
-<body class="freedom-page">
+<body>
 
-<header class="header">
-  <a href="index.html" class="brand">
-    <svg class="brand-icon" viewBox="0 0 64 64" width="28" height="28" fill="none" aria-hidden="true">
-      <circle cx="32" cy="32" r="28" stroke="#E2B26B" stroke-width="2" stroke-opacity="0.75"/>
-      <circle cx="32" cy="32" r="18" stroke="#64D2FF" stroke-width="1.5" stroke-dasharray="4 4"/>
-      <path d="M32 8L36 28L56 32L36 36L32 56L28 36L8 32L28 28L32 8Z" fill="#E2B26B"/>
-      <circle cx="32" cy="32" r="4" fill="#0B1F3A"/>
-    </svg>
-    <span>E-HA-RAH</span>
-  </a>
+  <header class="fr-header">
+    <a href="index.html" class="fr-brand">E-HA-RAH</a>
 
-  <nav class="nav-menu" aria-label="Navegación principal">
-    <a href="index.html" class="nav-btn" data-es="Inicio" data-en="Home">Inicio</a>
-    <a href="freedom.html" class="nav-btn nav-btn-freedom active" data-es="Freedom" data-en="Freedom">Freedom</a>
-    <a href="relatos.html" class="nav-btn" data-es="Relatos" data-en="Stories">Relatos</a>
-    <a href="biblioteca.html" class="nav-btn" data-es="Biblioteca" data-en="Library">Biblioteca</a>
-    <a href="declaracion.html" class="nav-btn" data-es="Declaración" data-en="Declaration">Declaración</a>
-    <a href="index.html#proyectos" class="nav-btn" data-es="Proyectos" data-en="Projects">Proyectos</a>
-    <a href="index.html#filosofia" class="nav-btn" data-es="Filosofía" data-en="Philosophy">Filosofía</a>
-    <a href="index.html#contacto" class="nav-btn" data-es="Contacto" data-en="Contact">Contacto</a>
-  </nav>
+    <nav class="fr-nav" aria-label="Navegación">
+      <a href="index.html" data-es="Inicio" data-en="Home">Inicio</a>
+      <a href="freedom.html" class="is-active" data-es="Freedom" data-en="Freedom">Freedom</a>
+      <a href="relatos.html" data-es="Relatos" data-en="Stories">Relatos</a>
+      <a href="biblioteca.html" data-es="Biblioteca" data-en="Library">Biblioteca</a>
+      <a href="declaracion.html" data-es="Declaración" data-en="Declaration">Declaración</a>
+      <a href="index.html#contacto" data-es="Contacto" data-en="Contact">Contacto</a>
+    </nav>
 
-  <div class="top-actions">
-    <button id="reggae-toggle" class="action-pill reggae-btn" type="button" aria-pressed="false">
-      🎵 <span data-es="Reggae: OFF" data-en="Reggae: OFF">Reggae: OFF</span>
-    </button>
-    <button id="language-toggle" class="action-pill lang-toggle" type="button" aria-label="Change language">
-      🌐 ES | EN
-    </button>
-  </div>
-</header>
+    <div class="fr-actions">
+      <button id="fr-reggae" class="fr-btn fr-btn-reggae" type="button">
+        🎵 <span id="fr-reggae-label">Reggae: OFF</span>
+      </button>
+      <button id="fr-lang" class="fr-btn fr-btn-lang" type="button">
+        🌐 ES | EN
+      </button>
+    </div>
+  </header>
 
-<main class="freedom-container">
+  <main class="fr-wrap">
 
-  <section class="freedom-banner">
-    <span class="freedom-badge">E-HA-RAH · FREEDOM</span>
+    <!-- Bloque inicial con foto moderada al principio -->
+    <section class="fr-top-hero">
+      <div>
+        <span class="fr-tag">E-HA-RAH · FREEDOM</span>
+        <h1 data-es="MUJERES: MADRES, HIJAS, HERMANAS"
+            data-en="WOMEN: MOTHERS, DAUGHTERS, SISTERS">
+          MUJERES: MADRES, HIJAS, HERMANAS
+        </h1>
+        <p data-es="Libertad, dignidad y las estructuras del control. Investigación, prevención y un llamado a proteger la vida."
+           data-en="Freedom, dignity, and the structures of control. Investigation, prevention, and a call to protect life.">
+          Libertad, dignidad y las estructuras del control. Investigación, prevención y un llamado a proteger la vida.
+        </p>
+        <div class="fr-mini-motto"
+             data-es="Proteger sin dominar. Escuchar sin juzgar. Investigar sin inventar."
+             data-en="Protect without dominating. Listen without judging. Investigate without inventing.">
+          Proteger sin dominar. Escuchar sin juzgar. Investigar sin inventar.
+        </div>
+      </div>
 
-    <h1 data-es="MUJERES: MADRES, HIJAS, HERMANAS"
-        data-en="WOMEN: MOTHERS, DAUGHTERS, SISTERS">
-      MUJERES: MADRES, HIJAS, HERMANAS
-    </h1>
+      <figure class="fr-photo-box">
+        <img src="38254.png"
+             alt="Tres generaciones de mujeres ante una puerta abierta al amanecer y una cadena rompiéndose junto a una flor de loto"
+             data-es="Tres generaciones de mujeres ante una puerta abierta al amanecer y una cadena rompiéndose junto a una flor de loto"
+             data-en="Three generations of women before a doorway open to the dawn with a chain breaking beside a lotus flower">
+      </figure>
+    </section>
 
-    <p class="freedom-lead"
-       data-es="Libertad, dignidad y las estructuras del control. Investigación, prevención y un llamado a proteger la vida."
-       data-en="Freedom, dignity, and the structures of control. Investigation, prevention, and a call to protect life.">
-      Libertad, dignidad y las estructuras del control. Investigación, prevención y un llamado a proteger la vida.
+    <article class="fr-card"
+             data-es="<h2>1. NO SON PROPIEDAD DE NADIE</h2><p>Madres, hijas, hermanas, amigas: detrás de cada historia hay una persona con dignidad, voluntad, sueños y derecho a decidir sobre su propia vida.</p><p>Ninguna mujer ni ningún menor pertenece a otra persona. Nadie tiene derecho a utilizar el amor, la confianza, la religión, el dinero, el miedo o la necesidad para someter a alguien.</p>"
+             data-en="<h2>1. THEY BELONG TO NO ONE</h2><p>Mothers, daughters, sisters, friends: behind every story is a person with dignity, free will, dreams, and the right to decide over their own life.</p><p>No woman and no minor belongs to another person. No one has the right to use love, trust, religion, money, fear, or need to subjugate someone.</p>">
+      <h2>1. NO SON PROPIEDAD DE NADIE</h2>
+      <p>Madres, hijas, hermanas, amigas: detrás de cada historia hay una persona con dignidad, voluntad, sueños y derecho a decidir sobre su propia vida.</p>
+      <p>Ninguna mujer ni ningún menor pertenece a otra persona. Nadie tiene derecho a utilizar el amor, la confianza, la religión, el dinero, el miedo o la necesidad para someter a alguien.</p>
+    </article>
+
+    <article class="fr-card"
+             data-es="<h2>2. EL MIEDO COMO INSTRUMENTO DE CONTROL</h2><p>La fe y la espiritualidad pueden ser fuentes de consuelo, comunidad y esperanza. Sin embargo, algunas personas pueden utilizar creencias religiosas para imponer obediencia, exigir secretos, justificar abusos o amenazar con castigos espirituales.</p><div class='fr-highlight'>La libertad de creer también incluye la libertad de preguntar, disentir y marcharse.</div>"
+             data-en="<h2>2. FEAR AS AN INSTRUMENT OF CONTROL</h2><p>Faith and spirituality can be sources of comfort, community, and hope. However, some individuals may use religious beliefs to demand obedience, enforce secrecy, justify abuse, or threaten spiritual punishment.</p><div class='fr-highlight'>The freedom to believe also includes the freedom to question, dissent, and leave.</div>">
+      <h2>2. EL MIEDO COMO INSTRUMENTO DE CONTROL</h2>
+      <p>La fe y la espiritualidad pueden ser fuentes de consuelo, comunidad y esperanza. Sin embargo, algunas personas pueden utilizar creencias religiosas para imponer obediencia, exigir secretos, justificar abusos o amenazar con castigos espirituales.</p>
+      <div class="fr-highlight">La libertad de creer también incluye la libertad de preguntar, disentir y marcharse.</div>
+    </article>
+
+    <article class="fr-card"
+             data-es="<h2>3. SEXUALIDAD, SILENCIO Y CHANTAJE</h2><p>Algunas formas de explotación utilizan la vergüenza y el secreto como instrumentos de control:</p><ul><li>Solicitar imágenes íntimas y después amenazar con divulgarlas.</li><li>Convencer a alguien de que debe demostrar amor, lealtad o agradecimiento mediante actos sexuales.</li><li>Utilizar fotografías, conversaciones o información privada para chantajear.</li><li>Hacer creer a una persona que denunciar destruirá su reputación o a su familia.</li><li>Aprovechar diferencias de edad, autoridad, dinero o poder.</li></ul><p>La vergüenza no debe proteger al agresor. La responsabilidad corresponde a quien manipula, amenaza o explota.</p>"
+             data-en="<h2>3. SEXUALITY, SILENCE, AND BLACKMAIL</h2><p>Some forms of exploitation use shame and secrecy as instruments of control:</p><ul><li>Requesting intimate images and later threatening to distribute them.</li><li>Convincing someone that they must prove love, loyalty, or gratitude through sexual acts.</li><li>Using photographs, conversations, or private information for blackmail.</li><li>Making a person believe that reporting the abuse will destroy their reputation or their family.</li><li>Taking advantage of differences in age, authority, money, or power.</li></ul><p>Shame must never protect the abuser. Responsibility belongs solely to the one who manipulates, threatens, or exploits.</p>">
+      <h2>3. SEXUALIDAD, SILENCIO Y CHANTAJE</h2>
+      <p>Algunas formas de explotación utilizan la vergüenza y el secreto como instrumentos de control:</p>
+      <ul>
+        <li>Solicitar imágenes íntimas y después amenazar con divulgarlas.</li>
+        <li>Convencer a alguien de que debe demostrar amor, lealtad o agradecimiento mediante actos sexuales.</li>
+        <li>Utilizar fotografías, conversaciones o información privada para chantajear.</li>
+        <li>Hacer creer a una persona que denunciar destruirá su reputación o a su familia.</li>
+        <li>Aprovechar diferencias de edad, autoridad, dinero o poder.</li>
+      </ul>
+      <p>La vergüenza no debe proteger al agresor. La responsabilidad corresponde a quien manipula, amenaza o explota.</p>
+    </article>
+
+    <article class="fr-card"
+             data-es="<h2>INICIATIVA DE ACOGIDA E-HA-RAH</h2><p>E-HA-RAH cuenta con un espacio físico destinado a formar parte de su iniciativa de refugio y acogida temporal, para personas que necesitan alejarse de situaciones de peligro, explotación, violencia o vulnerabilidad.</p><div class='fr-highlight'>E-HA-RAH: un lugar para llegar, recibir apoyo y comenzar de nuevo. No estás sola. No estás solo.</div>"
+             data-en="<h2>E-HA-RAH SHELTER INITIATIVE</h2><p>E-HA-RAH has a physical space designated as part of its temporary shelter and refuge initiative for individuals who need to escape situations of danger, exploitation, violence, or vulnerability.</p><div class='fr-highlight'>E-HA-RAH: a place to arrive, receive support, and start anew. You are not alone.</div>">
+      <h2>INICIATIVA DE ACOGIDA E-HA-RAH</h2>
+      <p>E-HA-RAH cuenta con un espacio físico destinado a formar parte de su iniciativa de refugio y acogida temporal, para personas que necesitan alejarse de situaciones de peligro, explotación, violencia o vulnerabilidad.</p>
+      <div class="fr-highlight">E-HA-RAH: un lugar para llegar, recibir apoyo y comenzar de nuevo. No estás sola. No estás solo.</div>
+    </article>
+
+    <div class="fr-bottom-btns">
+      <a href="index.html" class="fr-action-link fr-link-gold" data-es="Volver a inicio" data-en="Back to home">Volver a inicio</a>
+      <a href="mailto:e.ha.rah.newearth@gmail.com" class="fr-action-link fr-link-cyan" data-es="Contacto" data-en="Contact">Contacto</a>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>© 2026 E-HA-RAH | NEW EARTH ENTERPRISE</p>
+    <p data-es="Crear sin imponer. Guiar sin absorber. Proteger sin someter."
+       data-en="Create without imposing. Guide without absorbing. Protect without subjugating.">
+      Crear sin imponer. Guiar sin absorber. Proteger sin someter.
     </p>
+  </footer>
 
-    <div class="freedom-mantra"
-         data-es="Proteger sin dominar. Escuchar sin juzgar. Investigar sin inventar."
-         data-en="Protect without dominating. Listen without judging. Investigate without inventing.">
-      Proteger sin dominar. Escuchar sin juzgar. Investigar sin inventar.
-    </div>
-  </section>
+  <script>
+    (function () {
+      const langBtn = document.getElementById("fr-lang");
+      const reggaeBtn = document.getElementById("fr-reggae");
+      const reggaeLabel = document.getElementById("fr-reggae-label");
 
-  <!-- Imagen principal 38254.png -->
-  <figure class="freedom-photo-card">
-    <div class="freedom-photo-frame">
-      <img src="38254.png"
-           alt="Tres generaciones de mujeres mirando hacia una puerta abierta al amanecer mientras se rompe una cadena con una flor de loto"
-           data-es="Tres generaciones de mujeres mirando hacia una puerta abierta al amanecer mientras se rompe una cadena con una flor de loto"
-           data-en="Three generations of women looking toward a doorway open to the dawn as a chain breaks beside a lotus flower">
-    </div>
-    <figcaption class="freedom-caption"
-                data-es="Dignidad, memoria y libertad: abrir camino hacia la luz sin cadenas."
-                data-en="Dignity, memory, and freedom: opening the path toward light without chains.">
-      Dignidad, memoria y libertad: abrir camino hacia la luz sin cadenas.
-    </figcaption>
-  </figure>
+      let lang = "es";
+      try {
+        lang = localStorage.getItem("eharah_lang") || "es";
+      } catch (e) {}
 
-  <article class="freedom-block"
-           data-es="<h2>1. NO SON PROPIEDAD DE NADIE</h2><p>Madres, hijas, hermanas, amigas: detrás de cada historia hay una persona con dignidad, voluntad, sueños y derecho a decidir sobre su propia vida.</p><p>Ninguna mujer ni ningún menor pertenece a otra persona. Nadie tiene derecho a utilizar el amor, la confianza, la religión, el dinero, el miedo o la necesidad para someter a alguien.</p><p>La explotación no siempre comienza con violencia física. Puede empezar con una promesa, una oportunidad, una invitación, una supuesta enseñanza espiritual, una oferta de trabajo o alguien que parece comprender perfectamente las necesidades de otra persona.</p>"
-           data-en="<h2>1. THEY BELONG TO NO ONE</h2><p>Mothers, daughters, sisters, friends: behind every story is a person with dignity, free will, dreams, and the right to decide over their own life.</p><p>No woman and no minor belongs to another person. No one has the right to use love, trust, religion, money, fear, or need to subjugate someone.</p><p>Exploitation does not always begin with physical violence. It can start with a promise, an opportunity, an invitation, a supposed spiritual teaching, a job offer, or someone who seems to understand another person's needs completely.</p>">
-    <h2>1. NO SON PROPIEDAD DE NADIE</h2>
-    <p>Madres, hijas, hermanas, amigas: detrás de cada historia hay una persona con dignidad, voluntad, sueños y derecho a decidir sobre su propia vida.</p>
-    <p>Ninguna mujer ni ningún menor pertenece a otra persona. Nadie tiene derecho a utilizar el amor, la confianza, la religión, el dinero, el miedo o la necesidad para someter a alguien.</p>
-    <p>La explotación no siempre comienza con violencia física. Puede empezar con una promesa, una oportunidad, una invitación, una supuesta enseñanza espiritual, una oferta de trabajo o alguien que parece comprender perfectamente las necesidades de otra persona.</p>
-  </article>
+      let audioCtx = null;
+      let timer = null;
+      let playing = false;
 
-  <article class="freedom-block"
-           data-es="<h2>2. EL MIEDO COMO INSTRUMENTO DE CONTROL</h2><p>La fe y la espiritualidad pueden ser fuentes de consuelo, comunidad y esperanza. Sin embargo, algunas personas pueden utilizar creencias religiosas para imponer obediencia, exigir secretos, justificar abusos o amenazar con castigos espirituales.</p><div class='freedom-quote'>La libertad de creer también incluye la libertad de preguntar, disentir y marcharse.</div>"
-           data-en="<h2>2. FEAR AS AN INSTRUMENT OF CONTROL</h2><p>Faith and spirituality can be sources of comfort, community, and hope. However, some individuals may use religious beliefs to demand obedience, enforce secrecy, justify abuse, or threaten spiritual punishment.</p><div class='freedom-quote'>The freedom to believe also includes the freedom to question, dissent, and leave.</div>">
-    <h2>2. EL MIEDO COMO INSTRUMENTO DE CONTROL</h2>
-    <p>La fe y la espiritualidad pueden ser fuentes de consuelo, comunidad y esperanza. Sin embargo, algunas personas pueden utilizar creencias religiosas para imponer obediencia, exigir secretos, justificar abusos o amenazar con castigos espirituales.</p>
-    <div class="freedom-quote">La libertad de creer también incluye la libertad de preguntar, disentir y marcharse.</div>
-  </article>
+      function syncReggaeText() {
+        if (!reggaeLabel) return;
+        reggaeLabel.textContent = playing ? "Reggae: ON" : "Reggae: OFF";
+        reggaeBtn.classList.toggle("playing", playing);
+      }
 
-  <article class="freedom-block"
-           data-es="<h2>3. SEXUALIDAD, SILENCIO Y CHANTAJE</h2><p>Algunas formas de explotación utilizan la vergüenza y el secreto como instrumentos de control:</p><ul class='freedom-list'><li>Solicitar imágenes íntimas y después amenazar con divulgarlas.</li><li>Convencer a alguien de que debe demostrar amor, lealtad o agradecimiento mediante actos sexuales.</li><li>Utilizar fotografías, conversaciones o información privada para chantajear.</li><li>Hacer creer a una persona que denunciar destruirá su reputación o a su familia.</li><li>Aprovechar diferencias de edad, autoridad, dinero o poder.</li></ul><p>La vergüenza no debe proteger al agresor. La responsabilidad corresponde a quien manipula, amenaza o explota.</p>"
-           data-en="<h2>3. SEXUALITY, SILENCE, AND BLACKMAIL</h2><p>Some forms of exploitation use shame and secrecy as instruments of control:</p><ul class='freedom-list'><li>Requesting intimate images and later threatening to distribute them.</li><li>Convincing someone that they must prove love, loyalty, or gratitude through sexual acts.</li><li>Using photographs, conversations, or private information for blackmail.</li><li>Making a person believe that reporting the abuse will destroy their reputation or their family.</li><li>Taking advantage of differences in age, authority, money, or power.</li></ul><p>Shame must never protect the abuser. Responsibility belongs solely to the one who manipulates, threatens, or exploits.</p>">
-    <h2>3. SEXUALIDAD, SILENCIO Y CHANTAJE</h2>
-    <p>Algunas formas de explotación utilizan la vergüenza y el secreto como instrumentos de control:</p>
-    <ul class="freedom-list">
-      <li>Solicitar imágenes íntimas y después amenazar con divulgarlas.</li>
-      <li>Convencer a alguien de que debe demostrar amor, lealtad o agradecimiento mediante actos sexuales.</li>
-      <li>Utilizar fotografías, conversaciones o información privada para chantajear.</li>
-      <li>Hacer creer a una persona que denunciar destruirá su reputación o a su familia.</li>
-      <li>Aprovechar diferencias de edad, autoridad, dinero o poder.</li>
-    </ul>
-    <p>La vergüenza no debe proteger al agresor. La responsabilidad corresponde a quien manipula, amenaza o explota.</p>
-  </article>
+      function applyLang(nextLang) {
+        lang = nextLang === "en" ? "en" : "es";
+        document.documentElement.setAttribute("lang", lang);
 
-  <article class="freedom-block freedom-sanctuary"
-           data-es="<h2>INICIATIVA DE ACOGIDA E-HA-RAH</h2><p>E-HA-RAH cuenta con un espacio físico destinado a formar parte de su iniciativa de refugio y acogida temporal, para personas que necesitan alejarse de situaciones de peligro, explotación, violencia o vulnerabilidad.</p><p><strong>E-HA-RAH: un lugar para llegar, recibir apoyo y comenzar de nuevo. No estás sola. No estás solo.</strong></p>"
-           data-en="<h2>E-HA-RAH SHELTER INITIATIVE</h2><p>E-HA-RAH has a physical space designated as part of its temporary shelter and refuge initiative for individuals who need to escape situations of danger, exploitation, violence, or vulnerability.</p><p><strong>E-HA-RAH: a place to arrive, receive support, and start anew. You are not alone.</strong></p>">
-    <h2>INICIATIVA DE ACOGIDA E-HA-RAH</h2>
-    <p>E-HA-RAH cuenta con un espacio físico destinado a formar parte de su iniciativa de refugio y acogida temporal, para personas que necesitan alejarse de situaciones de peligro, explotación, violencia o vulnerabilidad.</p>
-    <p><strong>E-HA-RAH: un lugar para llegar, recibir apoyo y comenzar de nuevo. No estás sola. No estás solo.</strong></p>
-  </article>
+        document.querySelectorAll("[data-es][data-en]").forEach((el) => {
+          const val = el.getAttribute(lang === "en" ? "data-en" : "data-es");
+          if (!val) return;
+          if (el.tagName === "IMG") {
+            el.setAttribute("alt", val);
+          } else if (val.includes("<")) {
+            el.innerHTML = val;
+          } else {
+            el.textContent = val;
+          }
+        });
 
-  <div class="freedom-cta-row">
-    <a href="index.html" class="button button-primary" data-es="Volver al inicio" data-en="Back to home">Volver al inicio</a>
-    <a href="mailto:e.ha.rah.newearth@gmail.com" class="button button-secondary" data-es="Contactar" data-en="Contact">Contactar</a>
-  </div>
+        syncReggaeText();
+        try {
+          localStorage.setItem("eharah_lang", lang);
+        } catch (e) {}
+      }
 
-</main>
+      applyLang(lang);
 
-<footer>
-  <p>© 2026 E-HA-RAH | NEW EARTH ENTERPRISE</p>
-  <p data-es="Crear sin imponer. Guiar sin absorber. Proteger sin someter."
-     data-en="Create without imposing. Guide without absorbing. Protect without subjugating.">
-    Crear sin imponer. Guiar sin absorber. Proteger sin someter.
-  </p>
-</footer>
+      if (langBtn) {
+        langBtn.addEventListener("click", () => {
+          applyLang(lang === "es" ? "en" : "es");
+        });
+      }
 
-<script src="script.js"></script>
+      const bassNotes = [110.0, 110.0, 130.81, 146.83, 87.31, 87.31, 98.0, 110.0];
+      const chords = [
+        [220.0, 261.63, 329.63],
+        [174.61, 220.0, 261.63],
+        [261.63, 329.63, 392.0],
+        [196.0, 246.94, 293.66]
+      ];
+
+      function note(freq, type, filterFreq, gainPeak, dur, when) {
+        if (!audioCtx) return;
+        const osc = audioCtx.createOscillator();
+        const flt = audioCtx.createBiquadFilter();
+        const gain = audioCtx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, when);
+        flt.type = type === "triangle" ? "lowpass" : "bandpass";
+        flt.frequency.setValueAtTime(filterFreq, when);
+        gain.gain.setValueAtTime(0.001, when);
+        gain.gain.exponentialRampToValueAtTime(gainPeak, when + 0.02);
+        gain.gain.exponentialRampToValueAtTime(0.001, when + dur);
+        osc.connect(flt);
+        flt.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start(when);
+        osc.stop(when + dur + 0.02);
+      }
+
+      function toggleReggae() {
+        if (playing) {
+          playing = false;
+          clearInterval(timer);
+          timer = null;
+          syncReggaeText();
+          return;
+        }
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        if (!Ctx) return;
+        if (!audioCtx) audioCtx = new Ctx();
+        if (audioCtx.state === "suspended") audioCtx.resume();
+
+        playing = true;
+        let step = 0;
+        const tick = () => {
+          if (!playing || !audioCtx) return;
+          const now = audioCtx.currentTime;
+          const beat = step % 4;
+          const bar = Math.floor(step / 4) % chords.length;
+          if (beat === 0 || beat === 2) {
+            note(bassNotes[step % bassNotes.length], "triangle", 320, 0.2, 0.34, now);
+          }
+          if (beat === 1 || beat === 3) {
+            chords[bar].forEach((f) => note(f, "sawtooth", 920, 0.04, 0.14, now));
+          }
+          step += 1;
+        };
+        tick();
+        timer = setInterval(tick, 375);
+        syncReggaeText();
+      }
+
+      if (reggaeBtn) {
+        reggaeBtn.addEventListener("click", toggleReggae);
+      }
+    })();
+  </script>
 </body>
 </html>
