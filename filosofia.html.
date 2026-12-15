@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -6,6 +7,7 @@
   <meta name="theme-color" content="#0B1F3A">
   <meta name="description" content="E-HA-RAH: filosofía, amor, ciencia, espiritualidad, tecnología y naturaleza.">
   <title>Filosofía | E-HA-RAH</title>
+
   <style>
     :root {
       --navy: #071427;
@@ -28,7 +30,9 @@
     header {
       text-align: center;
       padding: 65px 20px 45px;
-      background: linear-gradient(145deg, #102849, #071427);
+      background:
+        radial-gradient(ellipse at center, rgba(212,175,55,.13), transparent 65%),
+        linear-gradient(145deg, #102849, #071427);
       border-bottom: 1px solid rgba(212,175,55,.35);
     }
 
@@ -84,6 +88,31 @@
 
     h2 { font-size: 25px; }
 
+    .welcome {
+      text-align: center;
+      padding: 45px 25px;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(212,175,55,.16), transparent 65%),
+        linear-gradient(145deg, #102849, #0B1F3A);
+      border: 1px solid rgba(212,175,55,.4);
+    }
+
+    .welcome h2 {
+      font-size: clamp(27px, 5vw, 36px);
+      margin-top: 5px;
+    }
+
+    .welcome .symbol {
+      font-size: 48px;
+    }
+
+    .welcome-message {
+      max-width: 680px;
+      margin: 15px auto;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
     .quote {
       text-align: center;
       color: var(--gold);
@@ -96,6 +125,23 @@
       border-left: 3px solid var(--gold);
       padding-left: 17px;
       margin: 20px 0;
+    }
+
+    .commitment {
+      padding: 15px 18px;
+      margin: 15px 0;
+      border: 1px solid rgba(212,175,55,.2);
+      border-radius: 10px;
+      background: rgba(7,20,39,.45);
+    }
+
+    .commitment h3 {
+      margin: 0 0 5px;
+    }
+
+    .commitment p {
+      margin: 5px 0;
+      color: var(--muted);
     }
 
     .language {
@@ -147,7 +193,8 @@
      data-en="PHILOSOPHY · AN INTERDEPENDENT VISION">
      FILOSOFÍA · UNA VISIÓN INTERDEPENDIENTE
   </p>
-  <div class="language">
+
+  <div class="language" aria-label="Language selector">
     <button class="active" onclick="setLanguage('es')" id="esBtn">ES</button>
     <button onclick="setLanguage('en')" id="enBtn">EN</button>
   </div>
@@ -163,6 +210,36 @@
 
 <main>
 
+  <!-- BIENVENIDA -->
+
+  <section class="welcome">
+    <div class="symbol">✧</div>
+
+    <h2 data-es="Aquí tienes un lugar. Aquí cuentas."
+        data-en="There is a place for you here. You matter.">
+      Aquí tienes un lugar. Aquí cuentas.
+    </h2>
+
+    <p class="welcome-message"
+       data-es="No importa de dónde vengas, qué idioma hables o qué camino hayas recorrido. Creemos en la dignidad de cada persona, en la diversidad y en la posibilidad de construir juntos."
+       data-en="It does not matter where you come from, what language you speak or which path you have walked. We believe in the dignity of every person, in diversity and in the possibility of building together.">
+      No importa de dónde vengas, qué idioma hables o qué camino hayas recorrido. Creemos en la dignidad de cada persona, en la diversidad y en la posibilidad de construir juntos.
+    </p>
+
+    <div class="quote"
+         data-es="WE ARE BELOVED · WE ARE DIFFERENT · WE ARE E-HA-RAH"
+         data-en="WE ARE BELOVED · WE ARE DIFFERENT · WE ARE E-HA-RAH">
+      WE ARE BELOVED · WE ARE DIFFERENT · WE ARE E-HA-RAH
+    </div>
+
+    <p data-es="Un lugar para aprender, compartir, crear y encontrar apoyo sin renunciar a nuestra identidad."
+       data-en="A place to learn, share, create and find support without giving up our identity.">
+      Un lugar para aprender, compartir, crear y encontrar apoyo sin renunciar a nuestra identidad.
+    </p>
+  </section>
+
+  <!-- VISION ORIGINAL -->
+
   <section>
     <h2 data-es="Nuestra visión" data-en="Our vision">Nuestra visión</h2>
     <p data-es="E-HA-RAH nace de una visión: explorar, aprender y construir sin imponer. Buscamos integrar conocimiento, conciencia, tecnología y naturaleza desde el respeto a la diversidad de la vida."
@@ -170,6 +247,8 @@
        E-HA-RAH nace de una visión: explorar, aprender y construir sin imponer. Buscamos integrar conocimiento, conciencia, tecnología y naturaleza desde el respeto a la diversidad de la vida.
     </p>
   </section>
+
+  <!-- AMOR ORIGINAL -->
 
   <section>
     <h2 data-es="El amor como principio fundamental" data-en="Love as a fundamental principle">El amor como principio fundamental</h2>
@@ -187,6 +266,8 @@
       El amor no sustituye al conocimiento: le da una razón para servir.
     </div>
   </section>
+
+  <!-- CINCO EJES ORIGINALES -->
 
   <section>
     <h2 data-es="Cinco ejes de nuestra filosofía" data-en="Five pillars of our philosophy">Cinco ejes de nuestra filosofía</h2>
@@ -232,6 +313,8 @@
     </div>
   </section>
 
+  <!-- LIBERTAD ORIGINAL -->
+
   <section>
     <h2 data-es="Libertad de pensamiento" data-en="Freedom of thought">Libertad de pensamiento</h2>
     <p data-es="Ninguna pregunta honesta debe avergonzarnos. Ninguna creencia debe imponerse. Las experiencias personales merecen respeto, y las afirmaciones sobre el mundo deben poder examinarse con evidencia."
@@ -243,6 +326,86 @@
        El conocimiento permanece abierto a revisión. Reconocer un error no es una derrota: es parte de aprender.
     </p>
   </section>
+
+  <!-- SIETE COMPROMISOS -->
+
+  <section>
+    <h2 data-es="Nuestros compromisos" data-en="Our commitments">Nuestros compromisos</h2>
+
+    <p data-es="Queremos construir un espacio donde las personas puedan participar con dignidad y respeto. Estos son los principios que orientan ese propósito:"
+       data-en="We want to build a space where people can participate with dignity and respect. These are the principles that guide that purpose:">
+      Queremos construir un espacio donde las personas puedan participar con dignidad y respeto. Estos son los principios que orientan ese propósito:
+    </p>
+
+    <div class="commitment">
+      <h3 data-es="1. Dignidad" data-en="1. Dignity">1. Dignidad</h3>
+      <p data-es="Ninguna persona debe ser reducida a una etiqueta, un error, una condición o una diferencia."
+         data-en="No person should be reduced to a label, a mistake, a condition or a difference.">
+        Ninguna persona debe ser reducida a una etiqueta, un error, una condición o una diferencia.
+      </p>
+    </div>
+
+    <div class="commitment">
+      <h3 data-es="2. Libertad" data-en="2. Freedom">2. Libertad</h3>
+      <p data-es="Pensar, preguntar, aprender y disentir sin imposiciones ni humillaciones."
+         data-en="Think, question, learn and disagree without imposition or humiliation.">
+        Pensar, preguntar, aprender y disentir sin imposiciones ni humillaciones.
+      </p>
+    </div>
+
+    <div class="commitment">
+      <h3 data-es="3. Respeto" data-en="3. Respect">3. Respeto</h3>
+      <p data-es="Las diferencias culturales, personales y de pensamiento no justifican el maltrato."
+         data-en="Cultural, personal and intellectual differences never justify mistreatment.">
+        Las diferencias culturales, personales y de pensamiento no justifican el maltrato.
+      </p>
+    </div>
+
+    <div class="commitment">
+      <h3 data-es="4. Protección" data-en="4. Protection">4. Protección</h3>
+      <p data-es="Trabajar por espacios responsables, prevenir daños y canalizar situaciones de riesgo hacia las instancias adecuadas."
+         data-en="Work toward responsible spaces, prevent harm and refer risk situations to appropriate services.">
+        Trabajar por espacios responsables, prevenir daños y canalizar situaciones de riesgo hacia las instancias adecuadas.
+      </p>
+    </div>
+
+    <div class="commitment">
+      <h3 data-es="5. Privacidad" data-en="5. Privacy">5. Privacidad</h3>
+      <p data-es="Tratar la información personal con cuidado. Los datos de las personas no deben convertirse en mercancía."
+         data-en="Handle personal information carefully. People's data must never become a commodity.">
+        Tratar la información personal con cuidado. Los datos de las personas no deben convertirse en mercancía.
+      </p>
+    </div>
+
+    <div class="commitment">
+      <h3 data-es="6. Solidaridad" data-en="6. Solidarity">6. Solidaridad</h3>
+      <p data-es="Pedir ayuda no debe ser motivo de vergüenza. Cooperar y compartir también construye comunidad."
+         data-en="Asking for help should never be a source of shame. Cooperation and sharing also build community.">
+        Pedir ayuda no debe ser motivo de vergüenza. Cooperar y compartir también construye comunidad.
+      </p>
+    </div>
+
+    <div class="commitment">
+      <h3 data-es="7. Transparencia" data-en="7. Transparency">7. Transparencia</h3>
+      <p data-es="Reconocer nuestros errores, explicar nuestros límites y no prometer capacidades que todavía no hemos construido."
+         data-en="Acknowledge our mistakes, explain our limitations and never promise capabilities we have not yet built.">
+        Reconocer nuestros errores, explicar nuestros límites y no prometer capacidades que todavía no hemos construido.
+      </p>
+    </div>
+
+    <div class="quote"
+      data-es="Un espacio seguro también necesita límites: no al acoso, las amenazas, la explotación ni la violencia."
+      data-en="A safe space also needs boundaries: no harassment, threats, exploitation or violence.">
+      Un espacio seguro también necesita límites: no al acoso, las amenazas, la explotación ni la violencia.
+    </div>
+
+    <p data-es="Estos compromisos expresan nuestro propósito. Su cumplimiento requiere construir mecanismos reales de privacidad, moderación, protección y atención responsable."
+       data-en="These commitments express our purpose. Fulfilling them requires real privacy, moderation, protection and responsible support mechanisms.">
+      Estos compromisos expresan nuestro propósito. Su cumplimiento requiere construir mecanismos reales de privacidad, moderación, protección y atención responsable.
+    </p>
+  </section>
+
+  <!-- RESPONSABILIDAD ORIGINAL -->
 
   <section>
     <h2 data-es="Nuestra responsabilidad" data-en="Our responsibility">Nuestra responsabilidad</h2>
@@ -256,6 +419,8 @@
        Crear sin imponer. Guiar sin absorber. Proteger sin dominar. Defender sin vengarse. Construir sin someter.
     </p>
   </section>
+
+  <!-- INVITACIÓN ORIGINAL -->
 
   <section>
     <h2 data-es="Una invitación" data-en="An invitation">Una invitación</h2>
@@ -277,7 +442,11 @@
     document.documentElement.lang = lang;
 
     document.querySelectorAll("[data-es]").forEach(el => {
-      el.textContent = el.getAttribute("data-" + lang);
+      const translation = el.getAttribute("data-" + lang);
+
+      if (translation !== null) {
+        el.textContent = translation;
+      }
     });
 
     document.getElementById("esBtn").classList.toggle("active", lang === "es");
