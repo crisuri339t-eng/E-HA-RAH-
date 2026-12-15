@@ -323,10 +323,44 @@
 
       <figure class="fr-photo-box">
         <img src="38254.png"
+          <figure class="fr-photo-box">
+        <img id="fr-main-img"
+             src="38254.png"
              alt="Tres generaciones de mujeres ante una puerta abierta al amanecer y una cadena rompiéndose junto a una flor de loto"
              data-es="Tres generaciones de mujeres ante una puerta abierta al amanecer y una cadena rompiéndose junto a una flor de loto"
-             data-en="Three generations of women before a doorway open to the dawn with a chain breaking beside a lotus flower">
+             data-en="Three generations of women before a doorway open to the dawn with a chain breaking beside a lotus flower"
+             onload="this.style.display='block'; document.getElementById('fr-img-fallback').style.display='none';"
+             onerror="this.style.display='none'; document.getElementById('fr-img-fallback').style.display='block';">
+
+        <div id="fr-img-fallback" style="display:none; padding: 1.5rem; text-align: center;">
+          <svg viewBox="0 0 320 220" width="100%" style="max-width:300px; height:auto; display:block; margin:0 auto 0.75rem;" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="frSun" cx="72%" cy="38%" r="45%">
+                <stop offset="0%" stop-color="#FFE49E" stop-opacity="0.95"/>
+                <stop offset="55%" stop-color="#E2B26B" stop-opacity="0.3"/>
+                <stop offset="100%" stop-color="#07111F" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <rect width="320" height="220" rx="12" fill="#081426"/>
+            <rect width="320" height="220" rx="12" fill="url(#frSun)"/>
+            <!-- Puerta abierta al amanecer -->
+            <rect x="205" y="42" width="66" height="118" rx="4" fill="#182D4D" stroke="#F8D68D" stroke-width="2"/>
+            <circle cx="238" cy="96" r="14" fill="#FFD27D"/>
+            <!-- Flor de loto y cadena -->
+            <path d="M120 165C135 142 155 142 170 165C155 174 135 174 120 165Z" fill="#C99346"/>
+            <path d="M135 162C142 144 148 144 155 162" stroke="#F8D68D" stroke-width="2" fill="none"/>
+            <line x1="25" y1="185" x2="128" y2="185" stroke="#8FA3C0" stroke-width="4" stroke-dasharray="10 5"/>
+            <line x1="162" y1="185" x2="295" y2="185" stroke="#8FA3C0" stroke-width="4" stroke-dasharray="10 5"/>
+            <circle cx="145" cy="185" r="4" fill="#7EE3FF"/>
+          </svg>
+          <p style="font-size:0.86rem; color:#C8D7EB;"
+             data-es="Guarda 38254.png en esta misma carpeta para mostrar la ilustración completa."
+             data-en="Save 38254.png in this same folder to display the full illustration.">
+            Guarda 38254.png en esta misma carpeta para mostrar la ilustración completa.
+          </p>
+        </div>
       </figure>
+
     </section>
 
     <article class="fr-card"
