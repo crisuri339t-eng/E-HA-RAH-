@@ -1,0 +1,358 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Cosmos Creativo E-HA-RAH: un espacio gratuito para compartir arte, conocimientos, oficios y proyectos.">
+<title>Cosmos Creativo | E-HA-RAH</title>
+
+<style>
+:root {
+  --navy: #0B1F3A;
+  --deep: #071426;
+  --purple: #291C48;
+  --gold: #D4AF37;
+  --light: #F4D987;
+  --white: #f4f1e9;
+  --muted: #c4c5ce;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  color: var(--white);
+  background: var(--deep);
+  line-height: 1.7;
+}
+
+header {
+  text-align: center;
+  padding: 65px 20px 45px;
+  background: linear-gradient(145deg, var(--navy), var(--purple), var(--deep));
+  border-bottom: 1px solid var(--gold);
+}
+
+header .eyebrow {
+  color: var(--light);
+  letter-spacing: 4px;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+h1 {
+  color: var(--gold);
+  font-size: clamp(38px, 8vw, 65px);
+  margin: 15px 0 5px;
+  font-weight: normal;
+}
+
+header p {
+  max-width: 650px;
+  margin: 10px auto;
+  color: var(--muted);
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 15px;
+  background: #0B1F3A;
+  border-bottom: 1px solid #493b29;
+}
+
+nav a {
+  color: var(--light);
+  text-decoration: none;
+  padding: 7px 12px;
+  font-size: 14px;
+}
+
+nav a:hover { color: white; }
+
+main {
+  width: min(1050px, 92%);
+  margin: auto;
+}
+
+section {
+  padding: 45px 0;
+  border-bottom: 1px solid rgba(212,175,55,.22);
+}
+
+h2 {
+  color: var(--gold);
+  font-size: 29px;
+  font-weight: normal;
+  margin-top: 0;
+}
+
+h3 {
+  color: var(--light);
+  font-size: 20px;
+}
+
+p { color: var(--muted); }
+
+.intro {
+  text-align: center;
+  max-width: 780px;
+  margin: auto;
+}
+
+.principle {
+  margin: 30px 0;
+  padding: 25px;
+  text-align: center;
+  border: 1px solid var(--gold);
+  border-radius: 12px;
+  background: rgba(41,28,72,.35);
+  color: var(--light);
+  font-size: 21px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 17px;
+}
+
+.item {
+  padding: 22px;
+  background: rgba(11,31,58,.65);
+  border: 1px solid rgba(212,175,55,.35);
+  border-radius: 10px;
+}
+
+.item p { margin-bottom: 0; }
+
+.item h3 { margin-top: 0; }
+
+.contact {
+  text-align: center;
+  padding: 35px 20px;
+  border: 1px solid var(--gold);
+  border-radius: 12px;
+  background: linear-gradient(145deg, #0B1F3A, #291C48);
+}
+
+.contact-button {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 13px 24px;
+  border-radius: 6px;
+  background: var(--gold);
+  color: #071426;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contact-button:hover { background: var(--light); }
+
+ul { color: var(--muted); padding-left: 22px; }
+li { margin-bottom: 9px; }
+
+footer {
+  text-align: center;
+  padding: 30px 15px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+footer strong { color: var(--gold); }
+
+@media(max-width:600px) {
+  header { padding-top: 45px; }
+  section { padding: 32px 0; }
+  h2 { font-size: 25px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="eyebrow">E-HA-RAH presenta</div>
+  <h1>Cosmos Creativo</h1>
+  <p>Un espacio donde las ideas encuentran comunidad.</p>
+  <p>Crear, compartir y conectar.</p>
+</header>
+
+<nav aria-label="Navegación principal">
+  <a href="#bienvenida">Bienvenida</a>
+  <a href="#creaciones">Creaciones</a>
+  <a href="#oficios">Oficios</a>
+  <a href="#principios">Acuerdos</a>
+  <a href="#contacto">Participar</a>
+</nav>
+
+<main>
+
+<section id="bienvenida" class="intro">
+  <h2>Un lugar para compartir lo que somos capaces de crear</h2>
+  <p>
+    Creemos que la creatividad no pertenece solamente a las galerías,
+    las empresas o los grandes escenarios. También vive en los hogares,
+    los talleres, las aulas y las manos de quienes trabajan cada día.
+  </p>
+  <p>
+    El conocimiento, el arte y los oficios tienen valor.
+    Queremos abrir un espacio para que las personas puedan mostrar
+    lo que hacen, compartir lo que saben y encontrar nuevas conexiones.
+  </p>
+
+  <div class="principle">
+    No necesitas ser famoso, tener una empresa ni pagar para participar.
+  </div>
+</section>
+
+<section id="creaciones">
+  <h2>¿Qué puedes compartir?</h2>
+
+  <div class="grid">
+    <article class="item">
+      <h3>🎨 Arte y expresión</h3>
+      <p>Pintura, fotografía, ilustración, escultura, artesanía y diseño.</p>
+    </article>
+
+    <article class="item">
+      <h3>📚 Libros y escritura</h3>
+      <p>Libros, cuentos, poesía, relatos, publicaciones y proyectos editoriales.</p>
+    </article>
+
+    <article class="item">
+      <h3>🎵 Música y sonido</h3>
+      <p>Composiciones, instrumentos, producción musical y proyectos audiovisuales.</p>
+    </article>
+
+    <article class="item">
+      <h3>🎓 Enseñanza y conocimiento</h3>
+      <p>Cursos, talleres, clases, investigación y experiencias educativas.</p>
+    </article>
+
+    <article class="item">
+      <h3>🔮 Tarot y reflexión</h3>
+      <p>Tarot, oráculos, ilustraciones simbólicas y herramientas de reflexión personal.</p>
+    </article>
+
+    <article class="item">
+      <h3>🌱 Naturaleza y sostenibilidad</h3>
+      <p>Huertos, agricultura, jardinería, proyectos ecológicos y soluciones sustentables.</p>
+    </article>
+  </div>
+</section>
+
+<section id="oficios">
+  <h2>Los oficios también son creación</h2>
+  <p>
+    Hay arte en lo que se construye, se repara, se transforma y se aprende.
+    Reconocemos el conocimiento práctico y la experiencia de quienes trabajan con sus manos.
+  </p>
+
+  <div class="grid">
+    <article class="item">
+      <h3>🔧 Construcción e instalaciones</h3>
+      <p>Plomería, electricidad, albañilería, acabados y mantenimiento.</p>
+    </article>
+
+    <article class="item">
+      <h3>🪵 Carpintería y herrería</h3>
+      <p>Muebles, ebanistería, soldadura, metalistería y diseño artesanal.</p>
+    </article>
+
+    <article class="item">
+      <h3>⚙️ Mecánica y tecnología</h3>
+      <p>Reparación, electrónica, programación, fabricación y soluciones técnicas.</p>
+    </article>
+
+    <article class="item">
+      <h3>🧵 Textiles y creación manual</h3>
+      <p>Costura, bordado, confección, tejidos y diseño de prendas.</p>
+    </article>
+
+    <article class="item">
+      <h3>🍞 Cocina y gastronomía</h3>
+      <p>Cocina tradicional, panadería, repostería y proyectos gastronómicos.</p>
+    </article>
+
+    <article class="item">
+      <h3>🌿 Cuidado y entorno</h3>
+      <p>Jardinería, paisajismo, cuidado de espacios y agricultura.</p>
+    </article>
+  </div>
+</section>
+
+<section>
+  <div class="principle">
+    Tus manos también crean. Tu experiencia también enseña.
+  </div>
+  <p>
+    No importa si creas con un pincel, una computadora, una herramienta
+    o tus propias manos. Cada habilidad puede aportar algo valioso a la comunidad.
+  </p>
+</section>
+
+<section id="principios">
+  <h2>Acuerdos para convivir y compartir</h2>
+  <p>Queremos un espacio libre, respetuoso y seguro para todos.</p>
+
+  <ul>
+    <li>Tratar a todas las personas con respeto y dignidad.</li>
+    <li>Compartir contenido propio o contar con autorización de sus titulares.</li>
+    <li>No publicar material ilegal, discriminatorio, fraudulento o que promueva violencia.</li>
+    <li>Presentar con honestidad los productos, servicios, cursos y conocimientos.</li>
+    <li>No prometer curaciones, resultados garantizados ni beneficios sin evidencia.</li>
+    <li>Respetar la privacidad y no divulgar datos de otras personas sin consentimiento.</li>
+    <li>Identificar claramente cualquier actividad o servicio que tenga un costo.</li>
+    <li>Respetar las normas de seguridad, licencias y certificaciones aplicables a cada oficio.</li>
+    <li>No se permiten cuotas de publicación ni comisiones por participar en este espacio.</li>
+  </ul>
+
+  <p>
+    Cada propuesta será revisada antes de su publicación.
+    E-HA-RAH podrá rechazar o retirar contenido que incumpla estos acuerdos.
+  </p>
+  <p>
+    La presencia de una propuesta en esta página no significa que E-HA-RAH
+    certifique, garantice o respalde automáticamente a su autor o producto.
+  </p>
+</section>
+
+<section id="contacto">
+  <div class="contact">
+    <h2>¿Tienes algo que compartir?</h2>
+    <p>
+      Nos gustaría conocer tu trabajo, tu oficio, tus ideas o tu proyecto.
+      Cuéntanos quién eres y qué te gustaría aportar.
+    </p>
+    <p><strong>Participar no tiene costo.</strong></p>
+
+    <a class="contact-button"
+       href="mailto:e.ha.rah.newearth@gmail.com?subject=Propuesta%20para%20Cosmos%20Creativo">
+       Quiero compartir mi proyecto
+    </a>
+
+    <p>
+      También puedes escribirnos directamente a:
+      <br>
+      e.ha.rah.newearth@gmail.com
+    </p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <strong>E-HA-RAH</strong>
+  <p>Crear para la vida. Compartir sin imponer.</p>
+  <p>Cosmos Creativo · Un espacio para la comunidad.</p>
+</footer>
+
+</body>
+</html>
