@@ -4,284 +4,189 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0B1F3A">
-  <meta name="description" content="Relatos E-HA-RAH: cuentos, mitologías, historias y creatividad.">
+  <meta name="description" content="Relatos de E-HA-RAH | New Earth Enterprise. Lecturas y cuentos que alimentan la conciencia y la transformación.">
   <title>Relatos | E-HA-RAH</title>
   <link rel="stylesheet" href="style.css">
-
   <style>
-    .stories-hero {
-      position: relative;
-      min-height: 540px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      padding: 65px 8%;
-      overflow: hidden;
-      background:
-        linear-gradient(180deg, rgba(7,20,38,.25), rgba(7,20,38,.88)),
-        url("relatos-eharah.png") center 55% / cover no-repeat;
-    }
-
-    .stories-hero .eyebrow {
-      color: #F4D987;
-      letter-spacing: 4px;
-      font-size: .8rem;
-    }
-
-    .stories-hero h1 {
-      color: #FFF0C2;
-      font-size: clamp(2.4rem, 6vw, 4.5rem);
-      margin: 18px 0;
-      text-shadow: 0 3px 20px #000;
-    }
-
-    .stories-hero p {
-      color: #fff;
-      max-width: 720px;
-      line-height: 1.8;
-      font-size: 1.08rem;
-      text-shadow: 0 2px 10px #000;
-    }
-
-    .stories-content {
-      padding: 75px 8%;
-      text-align: center;
-    }
-
-    .stories-intro {
-      color: #B9C1CE;
-      max-width: 760px;
-      margin: 15px auto;
-      line-height: 1.8;
-    }
-
-    .story-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 25px;
-      max-width: 1100px;
-      margin: 45px auto;
-    }
-
-    .story-card {
-      padding: 32px 27px;
-      text-align: left;
-      border: 1px solid rgba(212,175,55,.38);
-      border-radius: 18px;
-      background: linear-gradient(145deg,#172F50,#0B1F3A);
-      box-shadow: 0 12px 30px rgba(0,0,0,.22);
-      transition: transform .25s ease, border-color .25s ease,
-                  box-shadow .25s ease;
-    }
-
-    .story-card:hover {
-      transform: translateY(-7px);
-      border-color: #D4AF37;
-      box-shadow: 0 16px 35px rgba(212,175,55,.12);
-    }
-
-    .story-number {
-      color: #D4AF37;
-      letter-spacing: 4px;
-      font-size: .85rem;
-    }
-
-    .story-card h2 {
-      color: #F4D987;
-      font-size: 1.4rem;
-      margin: 17px 0 12px;
-    }
-
-    .story-card p {
-      color: #C4CBD6;
-      line-height: 1.7;
-    }
-
-    .editorial-note {
-      max-width: 850px;
-      margin: 45px auto;
-      padding: 28px;
-      border-left: 3px solid #D4AF37;
-      border-radius: 0 14px 14px 0;
-      background: rgba(255,255,255,.045);
-      color: #C4CBD6;
-      text-align: left;
-      line-height: 1.8;
-    }
-
-    .editorial-note strong {
-      color: #F4D987;
-    }
-
-    .story-actions {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 16px;
-      margin: 30px auto;
-    }
-
-    .story-button {
-      display: inline-block;
-      padding: 14px 25px;
-      border: 1px solid #D4AF37;
-      border-radius: 30px;
-      color: #F8E8B0;
-      background: linear-gradient(135deg,#253C60,#111F39);
-      text-decoration: none;
-      font-weight: 600;
-      transition: all .25s ease;
-    }
-
-    .story-button:hover,
-    .story-button:focus-visible {
-      color: #071426;
-      background: linear-gradient(135deg,#F4D987,#D4AF37);
-      box-shadow: 0 5px 22px rgba(212,175,55,.25);
-      transform: translateY(-2px);
-    }
-
-    .story-invitation {
-      color: #D8DCE5;
-      line-height: 1.8;
-      margin-top: 35px;
-    }
-
-    @media(max-width:600px) {
-      .stories-hero {
-        min-height: 440px;
-        padding: 55px 7%;
-      }
-
-      .stories-content {
-        padding: 55px 6%;
-      }
-
-      .story-card {
-        padding: 26px 23px;
-      }
-    }
+    .gallery { max-width: 900px; margin: 0 auto; padding: 0 5% 4rem; }
+    .gallery h2 { color: #FFFFFF; margin-bottom: 0.4rem; font-size: clamp(1.5rem, 3vw, 2rem); }
+    .gallery .g-sub { color: var(--text-muted); margin-bottom: 1.6rem; }
+    .gallery .g-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.1rem; }
+    .gallery figure { margin: 0; background: var(--bg-card); border: 1.5px solid rgba(226, 178, 107, 0.3); border-radius: 14px; overflow: hidden; }
+    .gallery img { display: block; width: 100%; height: 200px; object-fit: cover; }
+    .gallery figcaption { padding: 0.75rem 1rem; color: var(--gold-light); font-size: 0.88rem; line-height: 1.55; }
+    .gallery .credito { display: block; color: var(--text-muted); font-size: 0.74rem; margin-top: 0.4rem; opacity: 0.8; }
   </style>
 </head>
-
 <body>
 
 <header class="header">
-  <a href="index.html" class="brand">E-HA-RAH</a>
-  <nav aria-label="Navegación principal">
-    <a href="index.html">Inicio</a>
-    <a href="relatos.html">Relatos</a>
-    <a href="biblioteca.html">Biblioteca</a>
-    <a href="index.html#proyectos">Proyectos</a>
-    <a href="index.html#filosofia">Filosofía</a>
-    <a href="index.html#contacto">Contacto</a>
+  <a href="index.html" class="brand">
+    <svg class="brand-icon" viewBox="0 0 64 64" width="28" height="28" fill="none" aria-hidden="true">
+      <circle cx="32" cy="32" r="28" stroke="#E2B26B" stroke-width="2" stroke-opacity="0.75"/>
+      <circle cx="32" cy="32" r="18" stroke="#64D2FF" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <path d="M32 8L36 28L56 32L36 36L32 56L28 36L8 32L28 28L32 8Z" fill="#E2B26B"/>
+      <circle cx="32" cy="32" r="4" fill="#0B1F3A"/>
+    </svg>
+    <span>E-HA-RAH</span>
+  </a>
+
+  <nav class="nav-menu" aria-label="Navegación principal">
+    <a href="index.html" class="nav-btn" data-es="Inicio" data-en="Home">Inicio</a>
+    <a href="freedom.html" class="nav-btn nav-btn-freedom" data-es="Freedom" data-en="Freedom">Freedom</a>
+    <a href="relatos.html" class="nav-btn active" data-es="Relatos" data-en="Stories">Relatos</a>
+    <a href="biblioteca.html" class="nav-btn" data-es="Biblioteca" data-en="Library">Biblioteca</a>
+    <a href="declaracion.html" class="nav-btn" data-es="Declaración" data-en="Declaration">Declaración</a>
+    <a href="gobernanza.html" class="nav-btn" data-es="Gobernanza" data-en="Governance">Gobernanza</a>
+    <a href="hoja-de-ruta.html" class="nav-btn" data-es="Hoja de Ruta" data-en="Roadmap">Hoja de Ruta</a>
+    <a href="manual.html" class="nav-btn" data-es="Manual Familiar" data-en="Family Manual">Manual Familiar</a>
+    <a href="#proyectos" class="nav-btn" data-es="Proyectos" data-en="Projects">Proyectos</a>
+    <a href="#filosofia" class="nav-btn" data-es="Filosofía" data-en="Philosophy">Filosofía</a>
+    <a href="#contacto" class="nav-btn" data-es="Contacto" data-en="Contact">Contacto</a>
   </nav>
+
+  <div class="top-actions">
+    <button id="language-toggle" class="action-pill lang-toggle" type="button" aria-label="Change language">
+      🌐 ES | EN
+    </button>
+  </div>
 </header>
 
 <main>
 
-  <section class="stories-hero">
-    <p class="eyebrow">E-HA-RAH · CULTURA Y CREATIVIDAD</p>
-    <h1>Relatos que nos conectan</h1>
-    <p>
-      Cada historia abre una puerta. Cada cultura guarda una memoria.
-      Te damos la bienvenida a un espacio para imaginar, descubrir,
-      compartir y aprender.
-    </p>
-  </section>
+<section id="inicio" class="hero" style="padding: 5rem 5% 3rem;">
+  <div class="hero-content">
+    <p class="eyebrow">NEW E-HA-RAH · RELATOS</p>
+    <h1>Historias que aprenden<br>nos mueven</h1>
+    <p>Cuentos, testimonios y lecturas del camino. Lo que ya liberamos en el mapa vive aquí, en palabras de verdad.</p>
+  </div>
+</section>
 
-  <section class="stories-content">
+<section id="proyectos" class="section">
+  <h2><span class="gold-label">✦</span> Relato 01 · Lectura del camino</h2>
 
-    <p class="eyebrow">UN UNIVERSO DE HISTORIAS</p>
-    <h2>Muchas voces, infinitas perspectivas.</h2>
+  <div class="eh-project-grid">
+    <article class="eh-project-card">
+      <span>LIBRO · 2004</span>
+      <h3>Guerreros de la roca</h3>
+      <p>Arno Ilgner, traducción al español. No es un libro sobre el miedo: es un programa para transformar la forma en que enfrentamos las alturas y, de paso, la vida.</p>
+    </article>
+    <article class="eh-project-card">
+      <span>EL CONCEPTO</span>
+      <h3>Un guerrero no pelea</h3>
+      <p>El guerrero no busca el combate: busca la impecabilidad — atención total, sin miedo, sin ego. Allí se encuentra el poder personal, entendido como capacidad real de actuar y de aprender.</p>
+    </article>
+    <article class="eh-project-card">
+      <span>LAS SEIS PALABRAS</span>
+      <h3>Consciencia · Sutil · Responsabilidad · Dar · Elegir · Escuchar</h3>
+      <p>Y luego el viaje: convertir la calma en práctica cuando el corazón late rápido. El momento decisivo es elegir — y luego escuchar la situación, no el ruido.</p>
+    </article>
+  </div>
 
-    <p class="stories-intro">
-      La imaginación no tiene fronteras. Aquí tienen lugar los cuentos,
-      las tradiciones, las leyendas y las historias que nos invitan
-      a mirar el mundo desde diferentes perspectivas.
-    </p>
+  <div style="max-width: 820px; margin: 2rem auto 0;">
+    <h3 style="color: #F7D794; letter-spacing: 0.08em; margin: 2rem 0 0.8rem;">Los siete pasos del camino (resumen del libro)</h3>
+    <ol style="color: var(--text-muted); line-height: 1.9; padding-left: 1.4rem;">
+      <li><strong>Tomar conciencia</strong> — observa tu diálogo interior y el terreno de tu valía.</li>
+      <li><strong>La vida es sutil</strong> — concentra la atención en el cuerpo y en lo real, no en el parloteo.</li>
+      <li><strong>Aceptar la responsabilidad</strong> — tu acción es tuya; culpar y desear te quita fuerza.</li>
+      <li><strong>Dar</strong> — pregunta qué puedes ofrecer a la actividad, no solo qué recibirás.</li>
+      <li><strong>Elegir</strong> — el momento de la verdad: retroceder también es una elección sin recelos.</li>
+      <li><strong>Escuchar</strong> — una vez dentro, aprende de la situación y de la vía.</li>
+      <li><strong>El viaje</strong> — vive el proceso, no solo el destino. La calma en el viaje es la victoria.</li>
+    </ol>
 
-    <div class="story-grid">
+    <p style="margin-top: 1.6rem;"><em>Nota: el archivo completo del libro no se publica aquí por razones de derechos de autor — sigue siendo tu libro y tu copia. Esta página es el diario de su lectura: los pasos y las enseñanzas en nuestras palabras.</em></p>
 
-      <article class="story-card">
-        <span class="story-number">01</span>
-        <h2>Cuentos</h2>
-        <p>
-          Historias originales, fábulas y narraciones para lectores
-          de todas las edades.
-        </p>
-      </article>
+    <h3 style="color: #F7D794; letter-spacing: 0.08em; margin: 2.4rem 0 0.8rem;">Mi testimonio</h3>
+    <p><em>Aquí escribe tus palabras: cómo llegaste a este libro, qué te cambió, qué traición o vínculo te llevó hasta aquí y qué aprendiste con el cuerpo, no solo con la cabeza.</em></p>
+    <blockquote style="margin-top: 1.6rem; padding: 1rem 1.4rem; border-left: 3px solid #E2B26B; color: #F4F7FB; font-style: italic;">
+      «Mi historia de despertar, escrita por mí, aquella que pensé hasta morir y que no se terminó…»
+      <footer style="color: var(--gold); font-style: normal; margin-top: 0.6rem;">— E-HA-RAH</footer>
+    </blockquote>
 
-      <article class="story-card">
-        <span class="story-number">02</span>
-        <h2>Mitologías</h2>
-        <p>
-          Tradiciones, símbolos y relatos mitológicos de diferentes
-          culturas del mundo.
-        </p>
-      </article>
+    <h3 style="color: #F7D794; letter-spacing: 0.08em; margin: 2.4rem 0 0.8rem;">La segunda lectura</h3>
+    <p>El camino tiene muchos libros: <em>El camino del guerrero pacífico</em>, de Dan Millman; <em>El oficio del guerrero</em>, de Robert Spencer; y el trabajo de Carlos Castañeda, por si quieres seguir el viaje con más amigos en la montaña.</p>
 
-      <article class="story-card">
-        <span class="story-number">03</span>
-        <h2>Historias y leyendas</h2>
-        <p>
-          Narraciones populares, memoria colectiva y leyendas
-          transmitidas entre generaciones.
-        </p>
-      </article>
-
-      <article class="story-card">
-        <span class="story-number">04</span>
-        <h2>Voces colaboradoras</h2>
-        <p>
-          Un espacio para autores y creadores que deseen compartir
-          sus obras, respetando siempre su autoría.
-        </p>
-      </article>
-
+    <div style="margin-top: 2rem; text-align: center;">
+      <a href="biblioteca.html" class="button button-primary">📚 Ver en la Biblioteca</a>
     </div>
+  </div>
+</section>
 
-    <div class="editorial-note">
-      <strong>Una nota para nuestros lectores</strong>
-      <p>
-        Los relatos presentados aquí pertenecen al ámbito de la
-        literatura, la tradición, la cultura y la imaginación.
-        No deben tomarse necesariamente como verdades definitivas,
-        ni tampoco descartarse sin reflexión. Cada lector es libre
-        de explorar, cuestionar y formar su propio criterio.
-      </p>
-    </div>
+<div class="gallery">
+  <h2><span class="gold-label">✦</span> Los honguitos</h2>
+  <p class="g-sub">De la tierra al cubo: así se reconoce la ostra y así se ve el micelio trabajando.</p>
+  <div class="g-grid">
+    <figure>
+      <img src="hongo-habitat.jpg" alt="Hongos ostra creciendo sobre un tronco" loading="lazy">
+      <figcaption>La ostra en su casa: sombrero en abanico, saliendo de madera muerta — nunca del suelo.
+      <span class="credito">Michel Langeveld vía iNaturalist · CC BY-SA 4.0 · Wikimedia Commons</span></figcaption>
+    </figure>
+    <figure>
+      <img src="hongo-laminas.jpg" alt="Láminas blancas de la ostra vistas desde abajo" loading="lazy">
+      <figcaption>Vista desde abajo: láminas blancas bajando por el tallo. Si no las tiene, no es ostra.
+      <span class="credito">Rosser1954 · CC BY-SA 4.0 · Wikimedia Commons</span></figcaption>
+    </figure>
+    <figure>
+      <img src="hongo-micelio.jpg" alt="Micelio blanco colonizando posos de café" loading="lazy">
+      <figcaption>Así se ve el éxito: blanco esponjoso comiéndose los posos de café.
+      <span class="credito">Tobi Kellner · Wikimedia Commons</span></figcaption>
+    </figure>
+  </div>
+</div>
 
-    <p class="story-invitation">
-      <strong>¿Quieres compartir una historia?</strong><br>
-      Nos encantará conocer tu propuesta y conversar sobre
-      posibles colaboraciones.
-    </p>
+<section id="solitario" class="section" style="max-width: 900px; margin: 0 auto 4rem; padding: 0 5%;">
+  <p class="eyebrow">RELATO 02 · TRADICIÓN ORAL</p>
+  <h2>El Solitario y la Verdad</h2>
+  <p style="color: var(--text-muted);">Cuento de tradición oral, recogido y ordenado para el archivo E-HA-RAH. Versión: Alternativa 3 (final del mundo entero), con el origen del Solitario.</p>
 
-    <div class="story-actions">
-      <a class="story-button"
-         href="mailto:e.ha.rah.newearth@gmail.com?subject=Colaboracion%20E-HA-RAH">
-        Compartir una historia
-      </a>
+  <h3 style="color: var(--gold-light); letter-spacing: 0.1em; margin: 2rem 0 0.8rem;">1. El lugar donde nació la verdad</h3>
+  <p>Mucho antes de los barcos y las banderas, hubo un lugar del que casi nadie habla. No tenía nombre porque nadie necesitaba ponerle uno: allí la verdad no se discutía, simplemente se vivía. Los que sabían de ella la llamaban el Origen. En el Origen no había reyes ni dueños. Había consejos de ancianos y ancianas que guardaban la memoria, y una regla simple: la palabra dada valía más que el oro, y ninguna mujer podía ser tomada como cosa. Quien rompía esa regla no era castigado con furia, sino con algo peor: se le quitaba la voz pública hasta que reparara lo que había roto. Del Origen salían mensajeros. No soldados, no conquistadores: mensajeros de la verdad. Iban de pueblo en pueblo recordando a la gente quién era. Uno de esos mensajeros fue el que después llamarían el Solitario. Salió joven, con un morral viejo y una sola instrucción: <em>No te quedes mucho en ningún lugar, y nunca digas tu nombre, porque el nombre se vuelve dueño de quien lo lleva.</em></p>
 
-      <a class="story-button" href="biblioteca.html">
-        Explorar la biblioteca
-      </a>
+  <h3 style="color: var(--gold-light); letter-spacing: 0.1em; margin: 2rem 0 0.8rem;">2. El mago que esparcía la verdad</h3>
+  <p>Mi abuela decía que el Solitario era mago. Y lo era, pero no de los que hacen trucos para asombrar. Su magia era otra: sabía hacer visible lo que estaba escondido y verdadero lo que estaba torcido. Dicen que cuando hablaba, las mentiras se caían solas, como hojas secas. Dicen que cuando contaba una historia, la gente recordaba cosas que había olvidado sin saber que las había olvidado. No lanzaba fuego ni rayos: esparcía la verdad como se esparce la semilla, y esperaba a que germinara en cada quien a su tiempo. Por eso no necesitaba ejércitos. Un pueblo que recuerda quién es no necesita que nadie lo salve.</p>
 
-      <a class="story-button" href="index.html">
-        Volver al inicio
-      </a>
-    </div>
+  <h3 style="color: var(--gold-light); letter-spacing: 0.1em; margin: 2rem 0 0.8rem;">3. Los que se torcieron</h3>
+  <p>Pero no todos los que salieron del Origen salieron limpios. Hubo un grupo que, al ver tierras más ricas y pueblos más mansos, empezó a pensar distinto. Dijeron que la verdad era un lujo, que el poder era mejor maestro. Empezaron a tomar lo que no era suyo, a levantar la mano contra las mujeres, a cambiar la memoria por conveniencia. Y el Origen hizo lo que hacía siempre: les quitó la voz. Los expulsó.</p>
+  <p><em>No sois nuestros; sois lo que elegisteis ser.</em></p>
+  <p>Aquellos expulsados fueron los primeros piratas. No nacieron piratas: se hicieron. Y con el tiempo, sus barcos se multiplicaron por mares que ya no recordaban de dónde venían.</p>
 
-  </section>
+  <h3 style="color: var(--gold-light); letter-spacing: 0.1em; margin: 2rem 0 0.8rem;">4. Los hijos divididos</h3>
+  <p>Aquí está la parte que pocos saben. Aquellos primeros expulsados tuvieron hijos. Y cuando los padres murieron —unos de vejez, otros de sus propias guerras—, los hijos quedaron solos con una herencia extraña: la vergüenza de un nombre que no eligieron y el hambre de un lugar que nunca tuvieron.</p>
+  <p>Se dividieron en dos grupos.</p>
+  <p>El primero creció amargado y silencioso. Aprendió a desconfiar de todo, a no creer en nadie, a sobrevivir sin pedir nada. La gente del pueblo, cuando los veía pasar, les decía <em>"los de la generación perdida"</em>: los que nacieron después de la caída y no supieron qué hacer con ella. Vivían de lo que podían, robando poco, escondiendo mucho, con la mirada puesta en un pasado que no vivieron y un futuro que no confiaban en tener.</p>
+  <p>El segundo creció distinto: con el pecho inflado y los brazos abiertos, creyendo que la fuerza lo arreglaba todo. A estos el pueblo les puso un apodo cariñoso y triste a la vez: <em>"los Popeyes"</em> —los que se creían invencibles—, y junto a ellos siempre andaba una mujer a la que llamaban <em>"su Olivia"</em>: la que los cuidaba, la que los calmaba, la que cargaba con el peso de que aquellos hombres no se cayeran.</p>
+  <p>Ellos no lo sabían, pero hacían todo —todo— para satisfacer lo que quedaba de sus padres: el recuerdo de un poder que nunca fue suyo y la fantasía de que, si eran bastante fuertes, por fin serían amados.</p>
+  <p>Los dos grupos eran hermanos sin saberlo. Y los dos estaban heridos por la misma cosa: la ausencia de unos padres que se perdieron a sí mismos.</p>
+
+  <h3 style="color: var(--gold-light); letter-spacing: 0.1em; margin: 2rem 0 0.8rem;">5. Los hijos ignorantes que cantaban lo que hacían</h3>
+  <p>Mi abuela contaba algo que a muchos les cuesta creer: que aquellos hijos eran tan ignorantes que cantaban abiertamente lo que hacían. Se reunían en las plazas, en las tabernas, en los caminos, y entonaban coplas contando sus robos, sus burlas, sus conquistas. Creían que cantar sus hazañas los hacía grandes. No entendían que cada verso era una confesión. No sabían que la verdad, cuando se canta sin vergüenza, deja de ser secreto y se vuelve prueba. Y así fue como el Solitario los reconoció. No necesitó espías ni mapas. Le bastó escuchar. Donde había un coro que se jactaba de lo que hacía, allí estaban ellos. El canto era su firma, y la firma los delataba. Había otros —peores todavía— que no cantaban por ignorancia, sino por gusto: les gustaba que las mujeres estuvieran expuestas, haciendo lo que ellos querían. A esos el Solitario los reconoció por otra señal: porque en sus fiestas las mujeres no bailaban, eran exhibidas; no hablaban, eran mostradas. Y el Solitario, que había aprendido en el Origen que ninguna mujer es cosa, supo al instante de qué lado estaba cada quien.</p>
+
+  <h3 style="color: var(--gold-light); letter-spacing: 0.1em; margin: 2rem 0 0.8rem;">6. El Solitario y su misión</h3>
+  <p>El Solitario lo supo todo. Lo supo porque el Origen se lo dijo antes de partir, y porque lo vio con sus propios ojos en los pueblos que recorrió: vio a los de la generación perdida robar por hambre, y vio a los Popeyes gritar por miedo, y vio a las Olivias de todos los pueblos cargar solas con lo que nadie más quería cargar. Y entendió algo que le cambió la misión. No venía a castigar a los hijos. Los hijos no eran los padres. Venía a algo más difícil: a deshacer la mentira que los hacía daño a ellos y a los pueblos. Por eso, cuando llegó al pueblo de las montañas que olían a sal y a hierba seca, no habló de los piratas. Habló de la verdad. Porque sabía que un pueblo que recuerda quién es no necesita que nadie lo salve; y sabía que un hijo herido, cuando entiende de dónde viene su herida, deja de necesitar hacer daño para sentirse alguien.</p>
+
+  <h3 style="color: var(--gold-light); letter-spacing: 0.1em; margin: 2rem 0 0.8rem;">7. Las tres cosas que enseñó</h3>
+  <p>En el patio de la casa más vieja del pueblo, el Solitario no habló de armas ni de venganza. Les habló a las mujeres de tres cosas. La primera: la verdad no se presta. Lo que es tuyo no necesita el permiso de nadie para ser tuyo. Tu voz, tu historia, tu cuerpo, tu criterio: no se negocian con mentiras ajenas. La segunda: la fuerza está en la unión, no en el ruido. Una mujer sola puede ser silenciada. Pero cuando diez mujeres hablan la misma verdad, el pueblo entero escucha. La tercera: el que miente necesita que le creas. Si dejas de creerle, el mentiroso se queda solo con su mentira entre las manos. Las mujeres aprendieron. Empezaron a hablar entre ellas, primero en voz baja y luego en voz alta. Se pasaron la verdad como se pasa el pan: de mano en mano. Y cuando los piratas quisieron dividirlas, mintiendo sobre unas y otras, ellas ya sabían. Se miraron. Sonrieron. Y no les creyeron.</p>
+
+  <h3 style="color: var(--gold-light); letter-spacing: 0.1em; margin: 2rem 0 0.8rem;">8. Cómo termina</h3>
+  <p>El Solitario siguió caminando, pueblo tras pueblo, sin decir su nombre. Y las mujeres que aprendieron de él empezaron a escribir cartas: a otras mujeres, a otros pueblos, a otras orillas. Sin que los piratas lo supieran, el mundo entero se estaba contando la verdad de boca en boca. Los Popeyes, cuando llegaron a los últimos pueblos, encontraron puertas cerradas y mujeres que no les creían. Los de la generación perdida, cuando intentaron robar, encontraron despensas compartidas y nadie a quien culpar. Y en algún lugar, una Olivia levantó la cabeza por primera vez y dijo en voz alta lo que llevaba años callando:</p>
+  <p><em>Yo no vine al mundo a sostener a nadie que no quiera sostenerse.</em></p>
+  <p>Y esa frase se extendió como el viento.</p>
+  <p>El cuento termina así: los piratas no fueron derrotados en una batalla. Fueron desarmados por la verdad. Porque un mentiroso solo puede reinar donde le creen, y el mundo entero había dejado de creerles.</p>
+  <p>Y la última línea, la que casi nadie sabe y que muchas mujeres están conociendo hoy, dice:</p>
+  <p><em>No conquistaron un pueblo. Se enfrentaron a una red de mujeres que ya sabían —y que, al saber, también sanaron a los hijos que sus padres habían perdido.</em></p>
+
+  <div style="margin: 2.4rem 0; padding: 1.4rem 1.6rem; border-left: 3px solid #E2B26B; background: var(--bg-card); border-radius: 0 14px 14px 0;">
+    <p style="margin: 0; font-style: italic;">El Solitario no era uno solo; era cualquiera que recuerda la verdad y la pasa de mano en mano.</p>
+    <p style="margin: 0.8rem 0 0;">Tú y yo no somos diferentes.<br><strong>WE ARE BELOVED. WE ARE DIFFERENT. WE ARE E-HA-RAH.</strong></p>
+  </div>
+</section>
 
 </main>
 
 <footer>
-  <p>© 2026 E-HA-RAH | NEW EARTH ENTERPRISE</p>
-  <p>WE ARE BELOVED · WE ARE DIFFERENT · WE ARE E-HA-RAH</p>
+  <p>E-HA-RAH · New Earth Enterprise · ayudar, preservar, limpiar, liberar</p>
+  <p>© 2026 · Con amor con límites y fuerza con ternura</p>
 </footer>
 
 </body>
