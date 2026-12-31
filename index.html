@@ -51,7 +51,6 @@
 <section id="inicio" class="hero hero-video-section">
   <div class="video-backdrop">
     <video class="hero-video" autoplay muted loop playsinline poster="file_00000000e35881fd8616edf47649db00.png">
-      <source src="video_1.mp4" type="video/mp4">
     </video>
     <div class="video-overlay"></div>
   </div>
@@ -364,4 +363,60 @@
   <div class="weone-cta">
     <a class="neon-btn btn-cian" href="hoja-de-ruta.html" data-es="EXPLORAR CONOCIMIENTO" data-en="EXPLORE KNOWLEDGE">EXPLORAR CONOCIMIENTO</a>
     <a class="neon-btn btn-violeta" href="mailto:e.ha.rah.newearth@gmail.com" data-es="UNIRSE AL CAMPO" data-en="JOIN THE FIELD">UNIRSE AL CAMPO</a>
-    <a cl
+    <a class="neon-btn btn-rosa" href="declaracion.html" data-es="COMPARTIR AMOR" data-en="SHARE LOVE">COMPARTIR AMOR</a>
+    <a class="neon-btn btn-verde" href="gobernanza.html" data-es="PROTEGER LA VIDA" data-en="PROTECT LIFE">PROTEGER LA VIDA</a>
+    <a class="neon-btn btn-oro" href="index.html#contacto" data-es="CONTRIBUIR" data-en="CONTRIBUTE">CONTRIBUIR</a>
+  </div>
+
+  <div class="weone-video">
+    <h3 data-es="DJ Johanna · Dark Techno Set en el Subte" data-en="DJ Johanna · Dark Techno Set in the Subway">DJ Johanna · Dark Techno Set en el Subte</h3>
+    <div class="weone-video-frame">
+      <iframe src="https://www.youtube-nocookie.com/embed/bT3LoEa8ws0" title="DJ Johanna — música" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+    </div>
+    <p class="weone-commit" data-es="Tecnología sonora para el campo. Música de DJ Johanna para mover la conciencia del grupo. Si el reproductor no carga por bloqueadores, abre la canción aquí: <a href='https://music.youtube.com/watch?v=bT3LoEa8ws0' target='_blank' rel='noopener'>↗ YouTube Music</a>."
+       data-en="Sonic technology for the field. DJ Johanna's music to move the group's consciousness. If the player does not load due to blockers, open the track here: <a href='https://music.youtube.com/watch?v=bT3LoEa8ws0' target='_blank' rel='noopener'>↗ YouTube Music</a>.">
+      Tecnología sonora para el campo. Música de DJ Johanna para mover la conciencia del grupo.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>© 2026 E-HA-RAH | NEW EARTH ENTERPRISE</p>
+  <p data-es="Tecnología · Naturaleza · Conciencia · Innovación"
+     data-en="Technology · Nature · Consciousness · Innovation">
+    Tecnología · Naturaleza · Conciencia · Innovación
+  </p>
+  <p>WE ARE BELOVED · WE ARE DIFFERENT · WE ARE E-HA-RAH</p>
+</footer>
+
+​<script>
+(() => {
+const reggaeBtn = document.getElementById('reggae-toggle');
+if (!reggaeBtn) return;
+​const label = reggaeBtn.querySelector('span') || reggaeBtn;
+const player = new Audio('reggae.mp3');
+player.loop = true;
+​function setReggaeState(isPlaying) {
+reggaeBtn.setAttribute('aria-pressed', String(isPlaying));
+label.textContent = isPlaying ? 'Reggae: ON' : 'Reggae: OFF';
+}
+​reggaeBtn.addEventListener('click', async () => {
+try {
+if (player.paused) {
+await player.play();
+setReggaeState(true);
+} else {
+player.pause();
+setReggaeState(false);
+}
+} catch (err) {
+console.error('No se pudo reproducir el audio:', err);
+setReggaeState(false);
+}
+});
+})();
+</script>
+
+<script src="script.js"></script>
+</body>
